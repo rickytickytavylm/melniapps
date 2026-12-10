@@ -3510,7 +3510,7 @@ button.project-link {
 /* Selected work cards */
 .edit-work {
     display: grid;
-    gap: 3rem;
+    gap: 5rem;
     margin-top: 0.5rem;
 }
 
@@ -4020,10 +4020,21 @@ button.project-link {
     }
 
     .edit-flagship-media.edit-flagship-pair {
-        grid-column: 1 / -1;
-        grid-template-columns: 1.2fr 0.68fr;
-        align-items: center;
-        gap: 1rem;
+        grid-template-columns: 1.15fr 0.85fr;
+        align-items: end;
+        justify-items: center;
+        gap: 0.75rem;
+    }
+
+    .edit-flagship-media.edit-flagship-pair img {
+        width: auto;
+        max-width: 100%;
+        max-height: 32rem;
+        height: auto;
+    }
+
+    .edit-work {
+        gap: 7.5rem;
     }
 
     .edit-piece--wide {
@@ -4087,8 +4098,16 @@ button.project-link {
 
     .edit-piece figure.edit-shot-pair {
         grid-template-columns: 1.08fr 0.92fr;
-        gap: 0.55rem;
-        align-items: center;
+        gap: 0.75rem;
+        align-items: end;
+        justify-items: center;
+    }
+
+    .edit-piece figure.edit-shot-pair img {
+        width: auto;
+        max-width: 100%;
+        max-height: 28rem;
+        height: auto;
     }
 }
 
@@ -4104,6 +4123,28 @@ button.project-link {
 
     .edit-flagship-media {
         order: -1;
+    }
+
+    .edit-flagship-media.edit-flagship-pair,
+    .edit-piece figure.edit-shot-pair {
+        grid-template-columns: 1.12fr 0.88fr;
+        align-items: end;
+        justify-items: center;
+        gap: 0.45rem;
+    }
+
+    .edit-flagship-media.edit-flagship-pair img,
+    .edit-piece figure.edit-shot-pair img {
+        width: auto;
+        max-width: 100%;
+        max-height: 16.5rem;
+        height: auto;
+        object-fit: contain;
+        object-position: center bottom;
+    }
+
+    .edit-pair {
+        gap: 5rem;
     }
 
     .edit-piece-body {

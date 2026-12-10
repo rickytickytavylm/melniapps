@@ -4252,3 +4252,63 @@ button.project-link {
     }
 }
 
+
+.awards {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr 0.611fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.award {
+    margin: 0;
+    display: grid;
+    gap: 1rem;
+}
+
+.award img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: var(--ar);
+    border: 1px solid var(--edit-border);
+    border-radius: 6px;
+}
+
+.award figcaption {
+    display: grid;
+    gap: 0.35rem;
+}
+
+.award figcaption span {
+    color: var(--edit-faint);
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.award figcaption strong {
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.award figcaption p {
+    margin: 0;
+    color: var(--edit-muted);
+    font-size: 0.95rem;
+    line-height: 1.55;
+    text-wrap: pretty;
+}
+
+@media (max-width: 900px) {
+    .awards {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .award {
+        max-width: 26rem;
+    }
+}

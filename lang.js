@@ -24,6 +24,55 @@
         return link && link.href ? link.href : '';
     }
 
+    function withSearch(href) {
+        try {
+            var url = new URL(href, location.origin);
+            var incoming = new URLSearchParams(location.search);
+            incoming.forEach(function (value, key) {
+                if (!url.searchParams.has(key)) url.searchParams.append(key, value);
+            });
+            if (!url.hash && location.hash) url.hash = location.hash;
+            return url.toString();
+        } catch (e) {
+            return href;
+        }
+    }
+
+    function pageKey(path) {
+        var clean = String(path || '/').replace(/\/index\.html$/, '/').replace(/\.html$/, '');
+        if (clean.length > 1 && clean.charAt(clean.length - 1) === '/') clean = clean.slice(0, -1);
+        if (!clean || clean === '/') return 'p.home';
+        var slug = clean.replace(/^\//, '').replace(/[^A-Za-z0-9]+/g, '.').replace(/^\.+|\.+$/g, '');
+        var key = 'p.' + slug;
+        return key.length > 64 ? key.slice(0, 64) : key;
+    }
+
+    function viaKey(raw) {
+        var code = String(raw || '').replace(/[^A-Za-z0-9._-]/g, '').slice(0, 40);
+        if (code.length < 2) return '';
+        var key = 'v.' + code;
+        return key.length > 64 ? key.slice(0, 64) : key;
+    }
+
+    function hit(key) {
+        try {
+            if (sessionStorage.getItem('melni-hit-' + key)) return;
+            sessionStorage.setItem('melni-hit-' + key, '1');
+        } catch (e) {}
+        var ping = new Image();
+        ping.referrerPolicy = 'no-referrer';
+        ping.src = 'https://abacus.jasoncameron.dev/hit/melniapps.com/' + encodeURIComponent(key);
+    }
+
+    function trackVisit() {
+        var host = String(location.hostname || '').replace(/^www\./, '');
+        if (host !== 'melniapps.com') return;
+        hit(pageKey(location.pathname));
+        var params = new URLSearchParams(location.search);
+        var via = viaKey(params.get('via') || params.get('ref') || params.get('from'));
+        if (via) hit(via);
+    }
+
     var page = currentLang();
     var saved = savedLang();
     var preferred = saved || browserLang();
@@ -35,9 +84,12 @@
     if (preferred !== page) {
         var next = alternate(preferred);
         if (next && next !== location.href) {
-            location.replace(next);
+            location.replace(withSearch(next));
+            return;
         }
     }
+
+    trackVisit();
 
     document.addEventListener('DOMContentLoaded', function () {
         var buttons = document.querySelectorAll('.lang-switcher a');

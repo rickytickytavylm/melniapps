@@ -3890,6 +3890,97 @@ button.project-link {
     font-size: 1.05rem;
 }
 
+.edit-piece figure.edit-shot-pair {
+    display: grid;
+    gap: 0.45rem;
+    aspect-ratio: auto;
+    height: auto;
+    background: #111;
+}
+
+.edit-piece figure.edit-shot-pair img {
+    width: 100%;
+    height: 22rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+.case-facts--six {
+    grid-template-columns: 1fr 1fr;
+}
+
+.case-frame--phone {
+    max-width: 40rem;
+    margin: 1.75rem 0 0;
+    border-radius: 0.4rem;
+    overflow: hidden;
+}
+
+.ledger-total {
+    margin: 0.85rem 0 0;
+    color: #fff;
+}
+
+.ledger-table {
+    margin-top: 1.25rem;
+}
+
+.ledger-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.72rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.74);
+    font-size: 0.95rem;
+}
+
+.ledger-row strong {
+    color: #fff;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+
+.ledger-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.1rem;
+}
+
+.ledger-form input {
+    flex: 1 1 14rem;
+    min-width: 0;
+    padding: 0.65rem 0;
+    border: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    background: transparent;
+    color: #fff;
+    font: inherit;
+}
+
+.ledger-form button {
+    padding: 0.65rem 1.15rem;
+    border-radius: 999px;
+    background: #fff;
+    color: #111;
+    font: inherit;
+}
+
+.ledger code {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-size: 0.84em;
+}
+
+.ledger-note {
+    max-width: 40rem;
+    margin: 0;
+    padding: 0 0 4rem;
+    color: rgba(255, 255, 255, 0.48);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
 @media (min-width: 768px) {
     .edit-wrap,
     .case-wrap {
@@ -3971,6 +4062,19 @@ button.project-link {
 
     .case-facts {
         grid-template-columns: repeat(4, 1fr);
+    }
+
+    .case-facts--six {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .edit-piece figure.edit-shot-pair {
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 0.55rem;
+    }
+
+    .edit-piece figure.edit-shot-pair img {
+        height: 34rem;
     }
 }
 

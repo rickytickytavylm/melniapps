@@ -97,6 +97,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://melniapps.com/work/ruscatholic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/ruscatholic/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/ruscatholic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/work/ruscatholic/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/ru/work/ruscatholic/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/ruscatholic/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/ruscatholic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/work/ruscatholic/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://melniapps.com/work/loza/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/loza/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/loza/"/>

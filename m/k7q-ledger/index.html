@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сводка заходов | MELNI APPS</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/jpeg" href="../../fav.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../styles.css?v=17">
+    <script src="../../lang.js?v=2"></script>
+</head>
+<body>
+    <main class="case">
+        <article class="case-wrap ledger">
+            <header class="case-hero">
+                <p class="edit-eyebrow">Только для студии</p>
+                <h1>Сводка заходов.</h1>
+                <p class="edit-lede">Страница нигде на сайте не упомянута. Считается путь страницы и хвост ссылки. Имени, почты и точного адреса человека здесь нет.</p>
+            </header>
+            <section class="case-block">
+                <h2>Страницы</h2>
+                <p class="ledger-total" id="ledger-total">Считаю…</p>
+                <div class="ledger-table" id="ledger-pages"></div>
+            </section>
+            <section class="case-block">
+                <h2>Хвосты</h2>
+                <p>К любой публичной ссылке можно добавить <code>?via=имя</code>. Так же читаются <code>ref</code> и <code>from</code>. Пример: <code>https://melniapps.com/?via=partner</code>. Имя из латинских букв, цифр, точки, дефиса и подчёркивания, не короче двух знаков.</p>
+                <form class="ledger-form" id="ledger-form">
+                    <input id="ledger-code" type="text" name="code" autocomplete="off" placeholder="имя хвоста" maxlength="40">
+                    <button type="submit">Показать</button>
+                </form>
+                <div class="ledger-table" id="ledger-vias"></div>
+            </section>
+            <p class="ledger-note">Один заход считается один раз за открытую вкладку. Новый визит во вкладке считается снова. Цифры идут только с живого сайта melniapps.com, локальные просмотры сюда не попадают. Языковой переход не удваивает заход и сохраняет хвост.</p>
+        </article>
+    </main>
+    <script>
+        var PAGES = [
+            ['p.home', '/'],
+            ['p.ru', '/ru/'],
+            ['p.work.ruscatholic', '/work/ruscatholic/'],
+            ['p.ru.work.ruscatholic', '/ru/work/ruscatholic/'],
+            ['p.work.kira-ai', '/work/kira-ai/'],
+            ['p.ru.work.kira-ai', '/ru/work/kira-ai/'],
+            ['p.work.loza', '/work/loza/'],
+            ['p.ru.work.loza', '/ru/work/loza/'],
+            ['p.work.leo-recovery', '/work/leo-recovery/'],
+            ['p.ru.work.leo-recovery', '/ru/work/leo-recovery/'],
+            ['p.work.fides-et-ratio', '/work/fides-et-ratio/'],
+            ['p.ru.work.fides-et-ratio', '/ru/work/fides-et-ratio/'],
+            ['p.work.teni', '/work/teni/'],
+            ['p.ru.work.teni', '/ru/work/teni/'],
+            ['p.work.vostok-factory', '/work/vostok-factory/'],
+            ['p.ru.work.vostok-factory', '/ru/work/vostok-factory/'],
+            ['p.company', '/company.html'],
+            ['p.ru.company', '/ru/company.html'],
+            ['p.privacy', '/privacy.html'],
+            ['p.ru.privacy', '/ru/privacy.html'],
+            ['p.delete-account', '/delete-account/'],
+            ['p.ru.delete-account', '/ru/delete-account/'],
+            ['p.m.k7q-ledger', '/m/k7q-ledger/']
+        ];
+        var STORE = 'melni-via-names';
+
+        function readNames() {
+            try {
+                var raw = JSON.parse(localStorage.getItem(STORE) || '[]');
+                return Array.isArray(raw) ? raw : [];
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function writeNames(names) {
+            localStorage.setItem(STORE, JSON.stringify(names));
+        }
+
+        function cleanCode(raw) {
+            return String(raw || '').replace(/[^A-Za-z0-9._-]/g, '').slice(0, 40);
+        }
+
+        function readCount(key) {
+            return fetch('https://abacus.jasoncameron.dev/get/melniapps.com/' + encodeURIComponent(key), { cache: 'no-store' })
+                .then(function (response) {
+                    if (response.status === 404) return 0;
+                    if (!response.ok) return null;
+                    return response.json().then(function (data) {
+                        return typeof data.value === 'number' ? data.value : 0;
+                    });
+                })
+                .catch(function () { return null; });
+        }
+
+        function row(label, value) {
+            var line = document.createElement('div');
+            line.className = 'ledger-row';
+            var name = document.createElement('span');
+            name.textContent = label;
+            var count = document.createElement('strong');
+            count.textContent = value === null ? 'нет ответа' : String(value);
+            line.appendChild(name);
+            line.appendChild(count);
+            return line;
+        }
+
+        function loadPages() {
+            var box = document.getElementById('ledger-pages');
+            var totalNode = document.getElementById('ledger-total');
+            Promise.all(PAGES.map(function (item) {
+                return readCount(item[0]).then(function (value) {
+                    return { label: item[1], key: item[0], value: value };
+                });
+            })).then(function (rows) {
+                box.textContent = '';
+                var total = 0;
+                var failed = false;
+                rows.forEach(function (item) {
+                    box.appendChild(row(item.label, item.value));
+                    if (item.value === null) failed = true;
+                    else if (item.key !== 'p.m.k7q-ledger') total += item.value;
+                });
+                totalNode.textContent = failed
+                    ? 'Часть цифр не ответила. Обновите страницу через минуту.'
+                    : 'Всего по страницам, без этой сводки: ' + total;
+            });
+        }
+
+        function loadVias() {
+            var box = document.getElementById('ledger-vias');
+            var names = readNames();
+            box.textContent = '';
+            if (!names.length) {
+                var note = document.createElement('p');
+                note.className = 'ledger-note';
+                note.textContent = 'Пока нет сохранённых хвостов. Введите имя и нажмите «Показать».';
+                box.appendChild(note);
+                return;
+            }
+            Promise.all(names.map(function (code) {
+                return readCount('v.' + code).then(function (value) {
+                    return { code: code, value: value };
+                });
+            })).then(function (rows) {
+                box.textContent = '';
+                rows.forEach(function (item) {
+                    box.appendChild(row('?via=' + item.code, item.value));
+                });
+            });
+        }
+
+        document.getElementById('ledger-form').addEventListener('submit', function (event) {
+            event.preventDefault();
+            var code = cleanCode(document.getElementById('ledger-code').value);
+            if (code.length < 2) return;
+            var names = readNames();
+            if (names.indexOf(code) === -1) names.push(code);
+            writeNames(names);
+            document.getElementById('ledger-code').value = '';
+            loadVias();
+        });
+
+        loadPages();
+        loadVias();
+    </script>
+</body>
+</html>

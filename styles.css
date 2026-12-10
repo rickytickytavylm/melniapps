@@ -3569,6 +3569,19 @@ button.project-link {
     color: var(--edit-muted);
     line-height: 1.65;
 }
+.project-more p:first-child {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+}
+
+.project-more p:last-child:not(:first-child) {
+    font-size: 1.02rem;
+    text-wrap: pretty;
+}
 
 .project .edit-pills,
 .project .edit-partner,

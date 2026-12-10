@@ -3903,7 +3903,7 @@ button.project-link {
     gap: 0.45rem;
     aspect-ratio: auto;
     height: auto;
-    background: #111;
+    background: transparent;
 }
 
 .edit-piece figure.edit-shot-pair img {
@@ -3912,7 +3912,7 @@ button.project-link {
     height: auto;
     object-fit: contain;
     object-position: center;
-    background: #111;
+    background: transparent;
 }
 
 .case-facts--six {
@@ -4088,7 +4088,7 @@ button.project-link {
     .edit-piece figure.edit-shot-pair {
         grid-template-columns: 1.08fr 0.92fr;
         gap: 0.55rem;
-        align-items: start;
+        align-items: center;
     }
 }
 

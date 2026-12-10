@@ -4026,10 +4026,12 @@ button.project-link {
     }
 
     .edit-flagship-media.edit-flagship-pair img {
-        width: auto;
-        max-width: min(100%, 28rem);
-        max-height: 34rem;
+        width: 100%;
+        max-width: 100%;
         height: auto;
+        max-height: none;
+        object-fit: contain;
+        object-position: center;
     }
 
     .edit-work {
@@ -4102,10 +4104,12 @@ button.project-link {
     }
 
     .edit-piece figure.edit-shot-pair img {
-        width: auto;
-        max-width: min(100%, 32rem);
-        max-height: 34rem;
+        width: 100%;
+        max-width: 100%;
         height: auto;
+        max-height: none;
+        object-fit: contain;
+        object-position: center;
     }
 }
 
@@ -4132,11 +4136,11 @@ button.project-link {
 
     .edit-flagship-media.edit-flagship-pair img,
     .edit-piece figure.edit-shot-pair img {
-        width: auto;
-        max-width: min(100%, 19rem);
+        width: 100%;
+        max-width: 100%;
+        height: 28.5rem;
         max-height: none;
-        height: auto;
-        object-fit: contain;
+        object-fit: cover;
         object-position: center;
     }
 

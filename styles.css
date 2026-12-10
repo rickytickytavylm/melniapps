@@ -4254,48 +4254,54 @@ button.project-link {
 
 
 .awards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1rem;
+    --award-h: 31rem;
+    display: flex;
+    gap: 1.5rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.awards::-webkit-scrollbar {
+    display: none;
 }
 
 .award {
+    flex: none;
+    width: calc(var(--award-h) * var(--r));
     margin: 0;
-    display: grid;
-    grid-template-columns: 5rem 1fr;
-    gap: 1rem;
-    align-items: start;
-    padding: 1.1rem;
-    border: 1px solid var(--edit-border);
-    border-radius: 12px;
-    background: rgba(255, 255, 255, 0.025);
+    scroll-snap-align: start;
 }
 
 .award img {
     display: block;
-    width: 5rem;
-    height: 5rem;
+    width: 100%;
+    height: var(--award-h);
     object-fit: cover;
-    object-position: top;
-    border-radius: 8px;
+    border-radius: 22px;
+    border: 1px solid var(--edit-border);
+    background: #111;
 }
 
 .award figcaption {
     display: grid;
-    gap: 0.3rem;
-    min-width: 0;
+    gap: 0.25rem;
+    padding: 0.9rem 0.25rem 0;
 }
 
 .award figcaption span {
     color: var(--edit-faint);
-    font-size: 0.68rem;
-    letter-spacing: 0.14em;
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
 }
 
 .award figcaption strong {
     color: #fff;
-    font-size: 1.02rem;
+    font-size: 1rem;
     font-weight: 500;
     line-height: 1.3;
 }
@@ -4303,28 +4309,20 @@ button.project-link {
 .award figcaption p {
     margin: 0;
     color: var(--edit-muted);
-    font-size: 0.88rem;
+    font-size: 0.86rem;
     line-height: 1.5;
 }
 
 @media (max-width: 900px) {
     .awards {
-        grid-template-columns: none;
-        grid-auto-flow: column;
-        grid-auto-columns: 84%;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        scrollbar-width: none;
+        --award-h: 21rem;
+        gap: 0.9rem;
         margin: 0 -1.25rem;
         padding: 0 1.25rem;
         scroll-padding: 0 1.25rem;
     }
 
-    .awards::-webkit-scrollbar {
-        display: none;
-    }
-
-    .award {
-        scroll-snap-align: start;
+    .award img {
+        border-radius: 18px;
     }
 }

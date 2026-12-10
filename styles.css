@@ -4020,16 +4020,15 @@ button.project-link {
     }
 
     .edit-flagship-media.edit-flagship-pair {
-        grid-template-columns: 1.15fr 0.85fr;
-        align-items: end;
+        grid-template-columns: 1fr;
         justify-items: center;
-        gap: 0.75rem;
+        gap: 1.15rem;
     }
 
     .edit-flagship-media.edit-flagship-pair img {
         width: auto;
-        max-width: 100%;
-        max-height: 32rem;
+        max-width: min(100%, 28rem);
+        max-height: 34rem;
         height: auto;
     }
 
@@ -4097,16 +4096,15 @@ button.project-link {
     }
 
     .edit-piece figure.edit-shot-pair {
-        grid-template-columns: 1.08fr 0.92fr;
-        gap: 0.75rem;
-        align-items: end;
+        grid-template-columns: 1fr;
         justify-items: center;
+        gap: 1.15rem;
     }
 
     .edit-piece figure.edit-shot-pair img {
         width: auto;
-        max-width: 100%;
-        max-height: 28rem;
+        max-width: min(100%, 32rem);
+        max-height: 34rem;
         height: auto;
     }
 }
@@ -4127,20 +4125,19 @@ button.project-link {
 
     .edit-flagship-media.edit-flagship-pair,
     .edit-piece figure.edit-shot-pair {
-        grid-template-columns: 1.12fr 0.88fr;
-        align-items: end;
+        grid-template-columns: 1fr;
         justify-items: center;
-        gap: 0.45rem;
+        gap: 0.9rem;
     }
 
     .edit-flagship-media.edit-flagship-pair img,
     .edit-piece figure.edit-shot-pair img {
         width: auto;
-        max-width: 100%;
-        max-height: 16.5rem;
+        max-width: min(100%, 19rem);
+        max-height: none;
         height: auto;
         object-fit: contain;
-        object-position: center bottom;
+        object-position: center;
     }
 
     .edit-pair {

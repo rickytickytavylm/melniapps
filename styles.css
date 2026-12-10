@@ -4181,6 +4181,20 @@ button.project-link {
         object-fit: contain;
         object-position: center;
     }
+
+    .project figure.edit-shot-pair {
+        grid-template-columns: 1fr 1fr;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .project figure.edit-shot-pair img {
+        width: 100%;
+        height: 32rem;
+        max-height: none;
+        object-fit: cover;
+        object-position: center;
+    }
 }
 
 @media (max-width: 767px) {

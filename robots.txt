@@ -1,10 +1,46 @@
-# MELNI APPS — robots
-# Search engines and AI crawlers are welcome to index and cite this site.
+# MELNI APPS — robots.txt
+# Search engines, AI answer engines, and LLM crawlers are welcome to index and cite this site.
+# Structured LLM summaries: https://melniapps.com/llms.txt and https://melniapps.com/llms-full.txt
 
 User-agent: *
 Allow: /
 
-# --- AI / LLM crawlers (explicitly allowed so assistants can learn about us) ---
+# --- Google Search & Gemini / AI Overviews ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+# --- Yandex Search, Yandex Browser & Yandex Neuro / Alice ---
+User-agent: Yandex
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: YandexImages
+Allow: /
+
+User-agent: YandexMobileBot
+Allow: /
+
+User-agent: YandexAdditional
+Allow: /
+
+User-agent: YandexAdditionalBot
+Allow: /
+
+# --- OpenAI / ChatGPT Search ---
 User-agent: GPTBot
 Allow: /
 
@@ -14,7 +50,14 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
+# --- Anthropic / Claude ---
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: Claude-Web
@@ -23,13 +66,11 @@ Allow: /
 User-agent: anthropic-ai
 Allow: /
 
+# --- Perplexity, Apple Intelligence, Microsoft Copilot, Meta, DuckDuckGo, Grok ---
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: Perplexity-User
-Allow: /
-
-User-agent: Google-Extended
 Allow: /
 
 User-agent: Applebot
@@ -41,16 +82,22 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-User-agent: YandexBot
-Allow: /
-
-User-agent: Yandex
-Allow: /
-
-User-agent: CCBot
+User-agent: DuckAssistBot
 Allow: /
 
 User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://melniapps.com/sitemap.xml

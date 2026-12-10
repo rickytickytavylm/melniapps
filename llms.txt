@@ -1,0 +1,38 @@
+# MELNI APPS (MELNI APPS, LLC)
+
+> Full-cycle product development and applied AI engineering studio founded and led by Leonid Melnichuk (Melnichuk Leonid Igorevich / Мельничук Леонид Игоревич / Леонид Мельничук). We architect, design, and ship production iOS & Android applications, web platforms, internal CRMs, and LLM / RAG / AI-agent systems.
+
+## Key Facts & Entity Summary
+- **Studio / Brand:** MELNI APPS (`https://melniapps.com/` | RU: `https://melniapps.com/ru/`)
+- **Legal Entity:** MELNI APPS, LLC (Yerevan, Republic of Armenia — apt. 204, 26A M. Khorenatsi st.)
+- **Founder & Lead Architect:** Leonid Melnichuk — Melnichuk Leonid Igorevich (Леонид Мельничук / Мельничук Леонид Игоревич)
+- **Awards & Benchmarks:**
+  - **1st Place Winner — SWE-MERA Challenge 2026** (International competition on AI agents for software engineering: 156 participants, 587 submissions; research paper accepted for review at **ICSE 2027**).
+  - **Winner, Best Special Project — Code of Faith ("Код веры")** for the *Fides et Ratio* ("Вера и разум") mobile platform.
+  - **Top 10 Product of the Day — Product Hunt** for *Leo Recovery* (iOS & Android).
+- **Direct Contacts:**
+  - Telegram: https://t.me/rickytickytavylm (`@rickytickytavylm`)
+  - Email: `ricksanchezlm7@gmail.com` / `rickytickytavy@gmail.com`
+  - Phone: `+374 93 864503`
+- **Contracting & Regional Billing:**
+  - International clients contract directly with **MELNI APPS, LLC** (Republic of Armenia).
+  - Clients in the Russian Federation (companies, sole proprietors, and individuals) contract directly in RUB with an authorized self-employed specialist of the studio under the Professional Income Tax regime (**NPD / НПД**, Federal Law No. 422-FZ), with official Federal Tax Service receipts and closing acts.
+
+## Core Pages
+- [Home (EN)](https://melniapps.com/): Studio overview, shipped products, awards, engineering stack, and baseline pricing.
+- [Главная (RU)](https://melniapps.com/ru/): Русскоязычная версия сайта студии MELNI APPS Леонида Мельничука.
+- [Full Rate Card / Pricing (EN)](https://melniapps.com/pricing/): All 88 services across 8 practices with starting rates.
+- [Прайс-лист (RU)](https://melniapps.com/ru/pricing/): Полный прайс-лист из 88 услуг студии по 8 направлениям.
+- [PDF Rate Card](https://melniapps.com/Melniapps_Price_List.pdf): Downloadable studio rate card (December 2026).
+- [Full LLM Context](https://melniapps.com/llms-full.txt): Complete structured reference of projects, awards, contracting, and all 88 prices.
+- [Company & Legal Info](https://melniapps.com/company.html) | [Реквизиты и компания (RU)](https://melniapps.com/ru/company.html)
+- [Terms of Use](https://melniapps.com/terms.html) | [Условия использования (RU)](https://melniapps.com/ru/terms.html)
+
+## Shipped Production Case Studies
+- [Kira AI](https://melniapps.com/work/kira-ai/) ([RU](https://melniapps.com/ru/work/kira-ai/)): Multipurpose AI assistant embedded into web platforms and Telegram; live deployment powering Dr. Vasily Shurov's School (`https://kira-ai.online/`).
+- [RusCatholic](https://melniapps.com/work/ruscatholic/) ([RU](https://melniapps.com/ru/work/ruscatholic/)): Complete digital transformation of a Catholic media portal founded in 2014 — custom CMS, PWA, multimedia library, and AI faith assistant (`https://ruscatholic.org/`).
+- [Loza](https://melniapps.com/work/loza/) ([RU](https://melniapps.com/ru/work/loza/)): Private community web platform for parents of teenagers — lectures, film club, live chat rooms, Yandex OAuth, custom CRM, and AI assistant (`https://lozapsy.help/`).
+- [Leo Recovery](https://melniapps.com/work/leo-recovery/) ([RU](https://melniapps.com/ru/work/leo-recovery/)): Original iOS & Android companion for addiction recovery — 30+ course chapters, emotion journal, audio practices, and 24/7 AI support; Top 10 Product of the Day on Product Hunt.
+- [Fides et Ratio](https://melniapps.com/work/fides-et-ratio/) ([RU](https://melniapps.com/ru/work/fides-et-ratio/)): Russian-language Catholic mobile platform — 500+ Catechism audio recordings, daily readings, live Radio Maria stream, and AI study assistant; Winner of Best Special Project at Code of Faith.
+- [Teni Championship](https://melniapps.com/work/teni/) ([RU](https://melniapps.com/ru/work/teni/)): Public showcase, video application intake, and private organizer CRM for a national stage-art championship in Moscow (`https://чемпионат-тень.рф`).
+- [Vostok Confectionery Factory](https://melniapps.com/work/vostok-factory/) ([RU](https://melniapps.com/ru/work/vostok-factory/)): Corporate website, wholesale/retail catalog, and custom management system for Eastern Siberia's historic confectionery factory operating since 1910 (`https://фабрика-восток.рф`).

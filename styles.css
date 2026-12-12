@@ -3655,6 +3655,41 @@ button.project-link {
     text-transform: uppercase;
 }
 
+.edit-meta-name {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-width: 0;
+}
+
+.edit-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid rgba(122, 164, 255, 0.42);
+    background: rgba(48, 118, 255, 0.11);
+    color: #fff;
+    font-size: 0.62rem;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.edit-badge::before {
+    content: "";
+    flex: none;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #0a84ff;
+    box-shadow: 0 0 9px rgba(10, 132, 255, 0.95);
+}
+
 .edit-piece h3 {
     margin: 0.4rem 0 0;
     font-family: Inter, system-ui, sans-serif;

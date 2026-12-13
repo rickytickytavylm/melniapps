@@ -3716,6 +3716,11 @@ button.project-link {
 .edit-badge-star::after {
     content: "";
     position: absolute;
+    animation: badge-spark 3.4s ease-in-out infinite;
+}
+
+.edit-badge-star::after {
+    animation-delay: 0.15s;
 }
 
 .edit-badge-star::before {
@@ -3732,15 +3737,10 @@ button.project-link {
     background: linear-gradient(to left, transparent, rgba(255, 255, 255, 0.8), transparent);
 }
 
-.edit-badge:hover .edit-badge-star::before,
-.edit-badge:hover .edit-badge-star::after {
-    animation: badge-spark 3s ease-in-out;
-}
-
 @keyframes badge-spark {
     0% { transform: rotate(0deg) scale(1); }
-    50% { transform: rotate(180deg) scale(1.8); }
-    100% { transform: rotate(360deg) scale(1); }
+    28% { transform: rotate(180deg) scale(1.8); }
+    55%, 100% { transform: rotate(360deg) scale(1); }
 }
 
 .edit-piece h3 {

@@ -3280,7 +3280,7 @@ button.project-link {
 }
 
 .edit-section {
-    padding: 4.5rem 0;
+    padding: 3rem 0;
     border-top: 1px solid var(--edit-border);
     scroll-margin-top: 4.5rem;
 }
@@ -3292,7 +3292,7 @@ button.project-link {
 .edit-head {
     display: grid;
     gap: 1rem;
-    margin-bottom: 2.5rem;
+    margin-bottom: 2rem;
 }
 
 .edit h2 {
@@ -3512,7 +3512,7 @@ button.project-link {
 /* One list of projects, same order for each */
 .project-list {
     display: grid;
-    gap: 5rem;
+    gap: 4rem;
     margin-top: 0.5rem;
 }
 
@@ -3594,7 +3594,7 @@ button.project-link {
 /* Selected work cards */
 .edit-work {
     display: grid;
-    gap: 5rem;
+    gap: 4rem;
     margin-top: 0.5rem;
 }
 
@@ -4170,14 +4170,14 @@ button.project-link {
     }
 
     .edit-section {
-        padding: 6rem 0;
+        padding: 4rem 0;
     }
 
     .edit-head {
         grid-template-columns: 1.1fr 0.9fr;
         align-items: end;
         gap: 2.5rem;
-        margin-bottom: 3rem;
+        margin-bottom: 2.5rem;
     }
 
     .edit-head .edit-lede {
@@ -4208,7 +4208,7 @@ button.project-link {
 
     .project-list,
     .edit-work {
-        gap: 7.5rem;
+        gap: 6rem;
     }
 
     .edit-piece--wide {
@@ -4326,7 +4326,7 @@ button.project-link {
     }
 
     .edit-section {
-        padding: 3.5rem 0;
+        padding: 2.5rem 0;
     }
 
     .edit-flagship-media {

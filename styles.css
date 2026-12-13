@@ -5036,6 +5036,7 @@ button.project-link {
     overflow: hidden;
     border-radius: 12px;
     background: #08080a;
+    isolation: isolate;
 }
 
 @media (max-width: 767px) {
@@ -5517,7 +5518,43 @@ button.project-link {
     .mchip,
     .mchip::before,
     .earthball,
-    .cstar {
+    .cstar,
+    .uxsvg #ux-cursor,
+    .uxsvg #ux-box {
         animation: none !important;
     }
+}
+
+/* 5 — UX: Figma-style selection + flying cursor (Darlley/lazy-seahorse-31) */
+.uxsvg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.uxsvg #ux-cursor {
+    overflow: visible;
+    transform: translate3d(300px, 0, 0) scale(1);
+    transform-origin: center center;
+    transform-box: fill-box;
+    animation: uxcur 5s ease infinite alternate;
+}
+
+.uxsvg #ux-box {
+    opacity: 0;
+    animation: uxbox 5s ease infinite alternate;
+}
+
+@keyframes uxcur {
+    0% { opacity: 0; transform: translate3d(300px, 0, 0) scale(1); }
+    30% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    60% { opacity: 1; transform: translate3d(-200px, -200px, 0) scale(1); }
+    65% { opacity: 1; transform: translate3d(-200px, -200px, 0) scale(0.95); }
+    70% { opacity: 1; transform: translate3d(-200px, -200px, 0) scale(1); }
+    100% { opacity: 1; transform: translate3d(-300px, -50px, 0) scale(1); }
+}
+
+@keyframes uxbox {
+    0%, 60% { opacity: 0; }
+    65%, 100% { opacity: 1; }
 }

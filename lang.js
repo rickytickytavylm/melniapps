@@ -91,6 +91,32 @@
 
     trackVisit();
 
+    // Guard against horizontal pan gestures outside the intentional
+    // horizontal scroll strips being consumed as browser history navigation.
+    var panStart = null;
+    document.addEventListener('touchstart', function (event) {
+        if (event.touches.length !== 1) {
+            panStart = null;
+            return;
+        }
+        var target = event.target;
+        var inside = target && target.closest
+            ? target.closest('.craft-strip, .awards, .price-jumps')
+            : null;
+        var touch = event.touches[0];
+        panStart = inside ? null : { x: touch.clientX, y: touch.clientY };
+    }, { passive: true });
+    document.addEventListener('touchmove', function (event) {
+        if (!panStart || event.touches.length !== 1) return;
+        var touch = event.touches[0];
+        var dx = Math.abs(touch.clientX - panStart.x);
+        var dy = Math.abs(touch.clientY - panStart.y);
+        if (dx > 12 || dy > 12) {
+            if (dx > dy) event.preventDefault();
+            panStart = null;
+        }
+    }, { passive: false });
+
     document.addEventListener('DOMContentLoaded', function () {
         var buttons = document.querySelectorAll('.lang-switcher a');
         for (var i = 0; i < buttons.length; i++) {

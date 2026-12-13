@@ -56,9 +56,11 @@
 html {
     scroll-behavior: smooth;
     -webkit-scroll-behavior: smooth;
+    overscroll-behavior-x: none;
 }
 
 body {
+    overscroll-behavior-x: none;
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     background-color: var(--gray-900);
     color: var(--white);

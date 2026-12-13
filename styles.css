@@ -4982,3 +4982,542 @@ button.project-link {
     outline: 2px solid #fff;
     outline-offset: 5px;
 }
+
+/* Craft strip — animated quality cards (effects adapted from uiverse.io, MIT) */
+.craft-strip {
+    display: flex;
+    gap: 1.2rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.craft-strip::-webkit-scrollbar {
+    display: none;
+}
+
+.craft-card {
+    flex: 1 1 0;
+    min-width: 230px;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.3rem;
+    border-radius: 18px;
+    border: 1px solid var(--edit-border);
+    background: #0d0d10;
+    overflow: hidden;
+}
+
+.craft-card h3 {
+    margin: 0;
+    color: #fff;
+    font-size: 1.02rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+}
+
+.craft-card > p {
+    margin: 0;
+    color: var(--edit-muted);
+    font-size: 0.85rem;
+    line-height: 1.55;
+}
+
+.craft-stage {
+    position: relative;
+    height: 11.5rem;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #08080a;
+}
+
+@media (max-width: 767px) {
+    .craft-strip {
+        margin: 0 -1rem;
+        padding: 0 1rem;
+        scroll-padding: 0 1rem;
+        gap: 0.85rem;
+    }
+
+    .craft-card {
+        flex: 0 0 76%;
+        min-width: 0;
+    }
+}
+
+/* 1 — Adaptive design: morphing layout loader (Nawsome/ugly-skunk-66) */
+.ad-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 10;
+    width: 160px;
+    height: 100px;
+    margin-left: -80px;
+    margin-top: -50px;
+    border-radius: 5px;
+    background: #1e3f57;
+    animation: ad1 3s cubic-bezier(0.55, 0.3, 0.24, 0.99) infinite;
+}
+
+.ad-box.ad2 {
+    z-index: 11;
+    width: 150px;
+    height: 90px;
+    margin-top: -45px;
+    margin-left: -75px;
+    border-radius: 3px;
+    background: #3c517d;
+    animation-name: ad2;
+}
+
+.ad-box.ad3 {
+    z-index: 12;
+    width: 40px;
+    height: 20px;
+    margin-top: 50px;
+    margin-left: -20px;
+    border-radius: 0 0 5px 5px;
+    background: #6bb2cd;
+    animation-name: ad3;
+}
+
+@keyframes ad1 {
+    3%, 97% { width: 160px; height: 100px; margin-top: -50px; margin-left: -80px; }
+    30%, 36% { width: 80px; height: 120px; margin-top: -60px; margin-left: -40px; }
+    63%, 69% { width: 40px; height: 80px; margin-top: -40px; margin-left: -20px; }
+}
+
+@keyframes ad2 {
+    3%, 97% { height: 90px; width: 150px; margin-left: -75px; margin-top: -45px; }
+    30%, 36% { width: 70px; height: 96px; margin-left: -35px; margin-top: -48px; }
+    63%, 69% { width: 32px; height: 60px; margin-left: -16px; margin-top: -30px; }
+}
+
+@keyframes ad3 {
+    3%, 97% { height: 20px; width: 40px; margin-left: -20px; margin-top: 50px; }
+    30%, 36% { width: 8px; height: 8px; margin-left: -5px; margin-top: 49px; border-radius: 8px; }
+    63%, 69% { width: 16px; height: 4px; margin-left: -8px; margin-top: -37px; border-radius: 10px; }
+}
+
+/* 2 — Right stack: isometric assembling cubes (InfinityLoopGames/clever-jellyfish-67) */
+.stack3d {
+    --duration: 3s;
+    --primary: #34343e;
+    --primary-light: #5b5b68;
+    --primary-rgba: rgba(39, 94, 254, 0);
+    width: 200px;
+    height: 320px;
+    position: relative;
+    transform-style: preserve-3d;
+    transform: scale(0.6);
+    transform-origin: 50% 42%;
+}
+
+.stack3d:before,
+.stack3d:after {
+    --r: 20.5deg;
+    content: "";
+    width: 320px;
+    height: 140px;
+    position: absolute;
+    right: 32%;
+    bottom: -11px;
+    background: #08080a;
+    transform: translateZ(200px) rotate(var(--r));
+    animation: smask var(--duration) linear forwards infinite;
+}
+
+.stack3d:after {
+    --r: -20.5deg;
+    right: auto;
+    left: 32%;
+}
+
+.stack3d .sground {
+    position: absolute;
+    left: -50px;
+    bottom: -120px;
+    transform-style: preserve-3d;
+    transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(1);
+}
+
+.stack3d .sground div {
+    transform: rotateX(90deg) rotateY(0deg) translate(-48px, -120px) translateZ(100px) scale(0);
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(45deg, var(--primary) 0%, var(--primary) 50%, var(--primary-light) 50%, var(--primary-light) 100%);
+    transform-style: preserve-3d;
+    animation: sground var(--duration) linear forwards infinite;
+}
+
+.stack3d .sground div:before,
+.stack3d .sground div:after {
+    --rx: 90deg;
+    --ry: 0deg;
+    --x: 44px;
+    --y: 162px;
+    --z: -50px;
+    content: "";
+    width: 156px;
+    height: 300px;
+    opacity: 0;
+    background: linear-gradient(var(--primary), var(--primary-rgba));
+    position: absolute;
+    transform: rotateX(var(--rx)) rotateY(var(--ry)) translate(var(--x), var(--y)) translateZ(var(--z));
+    animation: sground-shine var(--duration) linear forwards infinite;
+}
+
+.stack3d .sground div:after {
+    --rx: 90deg;
+    --ry: 90deg;
+    --x: 0;
+    --y: 177px;
+    --z: 150px;
+}
+
+.stack3d .sbox {
+    --x: 0;
+    --y: 0;
+    position: absolute;
+    animation: var(--duration) linear forwards infinite;
+    transform: translate(var(--x), var(--y));
+}
+
+.stack3d .sbox div {
+    background-color: var(--primary);
+    width: 48px;
+    height: 48px;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: var(--duration) ease forwards infinite;
+    transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(0);
+}
+
+.stack3d .sbox div:before,
+.stack3d .sbox div:after {
+    --rx: 90deg;
+    --ry: 0deg;
+    --z: 24px;
+    --y: -24px;
+    --x: 0;
+    content: "";
+    position: absolute;
+    background-color: inherit;
+    width: inherit;
+    height: inherit;
+    transform: rotateX(var(--rx)) rotateY(var(--ry)) translate(var(--x), var(--y)) translateZ(var(--z));
+    filter: brightness(var(--b, 1.2));
+}
+
+.stack3d .sbox div:after {
+    --rx: 0deg;
+    --ry: 90deg;
+    --x: 24px;
+    --y: 0;
+    --b: 1.4;
+}
+
+.stack3d .sbox.sb0 { --x: -220px; --y: -120px; left: 58px; top: 108px; }
+.stack3d .sbox.sb1 { --x: -260px; --y: 120px; left: 25px; top: 120px; }
+.stack3d .sbox.sb2 { --x: 120px; --y: -190px; left: 58px; top: 64px; }
+.stack3d .sbox.sb3 { --x: 280px; --y: -40px; left: 91px; top: 120px; }
+.stack3d .sbox.sb4 { --x: 60px; --y: 200px; left: 58px; top: 132px; }
+.stack3d .sbox.sb5 { --x: -220px; --y: -120px; left: 25px; top: 76px; }
+.stack3d .sbox.sb6 { --x: -260px; --y: 120px; left: 91px; top: 76px; }
+.stack3d .sbox.sb7 { --x: -240px; --y: 200px; left: 58px; top: 87px; }
+
+.stack3d .sb0 { animation-name: sbm0; }
+.stack3d .sb0 div { animation-name: sbs0; }
+.stack3d .sb1 { animation-name: sbm1; }
+.stack3d .sb1 div { animation-name: sbs1; }
+.stack3d .sb2 { animation-name: sbm2; }
+.stack3d .sb2 div { animation-name: sbs2; }
+.stack3d .sb3 { animation-name: sbm3; }
+.stack3d .sb3 div { animation-name: sbs3; }
+.stack3d .sb4 { animation-name: sbm4; }
+.stack3d .sb4 div { animation-name: sbs4; }
+.stack3d .sb5 { animation-name: sbm5; }
+.stack3d .sb5 div { animation-name: sbs5; }
+.stack3d .sb6 { animation-name: sbm6; }
+.stack3d .sb6 div { animation-name: sbs6; }
+.stack3d .sb7 { animation-name: sbm7; }
+.stack3d .sb7 div { animation-name: sbs7; }
+
+@keyframes sbm0 {
+    12% { transform: translate(var(--x), var(--y)); }
+    25%, 52% { transform: translate(0, 0); }
+    80% { transform: translate(0, -32px); }
+    90%, 100% { transform: translate(0, 188px); }
+}
+
+@keyframes sbs0 {
+    6% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(0); }
+    14%, 100% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(1); }
+}
+
+@keyframes sbm1 {
+    16% { transform: translate(var(--x), var(--y)); }
+    29%, 52% { transform: translate(0, 0); }
+    80% { transform: translate(0, -32px); }
+    90%, 100% { transform: translate(0, 188px); }
+}
+
+@keyframes sbs1 {
+    10% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(0); }
+    18%, 100% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(1); }
+}
+
+@keyframes sbm2 {
+    20% { transform: translate(var(--x), var(--y)); }
+    33%, 52% { transform: translate(0, 0); }
+    80% { transform: translate(0, -32px); }
+    90%, 100% { transform: translate(0, 188px); }
+}
+
+@keyframes sbs2 {
+    14% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(0); }
+    22%, 100% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(1); }
+}
+
+@keyframes sbm3 {
+    24% { transform: translate(var(--x), var(--y)); }
+    37%, 52% { transform: translate(0, 0); }
+    80% { transform: translate(0, -32px); }
+    90%, 100% { transform: translate(0, 188px); }
+}
+
+@keyframes sbs3 {
+    18% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(0); }
+    26%, 100% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(1); }
+}
+
+@keyframes sbm4 {
+    28% { transform: translate(var(--x), var(--y)); }
+    41%, 52% { transform: translate(0, 0); }
+    80% { transform: translate(0, -32px); }
+    90%, 100% { transform: translate(0, 188px); }
+}
+
+@keyframes sbs4 {
+    22% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(0); }
+    30%, 100% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(1); }
+}
+
+@keyframes sbm5 {
+    32% { transform: translate(var(--x), var(--y)); }
+    45%, 52% { transform: translate(0, 0); }
+    80% { transform: translate(0, -32px); }
+    90%, 100% { transform: translate(0, 188px); }
+}
+
+@keyframes sbs5 {
+    26% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(0); }
+    34%, 100% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(1); }
+}
+
+@keyframes sbm6 {
+    36% { transform: translate(var(--x), var(--y)); }
+    49%, 52% { transform: translate(0, 0); }
+    80% { transform: translate(0, -32px); }
+    90%, 100% { transform: translate(0, 188px); }
+}
+
+@keyframes sbs6 {
+    30% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(0); }
+    38%, 100% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(1); }
+}
+
+@keyframes sbm7 {
+    40% { transform: translate(var(--x), var(--y)); }
+    53%, 52% { transform: translate(0, 0); }
+    80% { transform: translate(0, -32px); }
+    90%, 100% { transform: translate(0, 188px); }
+}
+
+@keyframes sbs7 {
+    34% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(0); }
+    42%, 100% { transform: rotateY(-47deg) rotateX(-15deg) rotateZ(15deg) scale(1); }
+}
+
+@keyframes sground {
+    0%, 65% { transform: rotateX(90deg) rotateY(0deg) translate(-48px, -120px) translateZ(100px) scale(0); }
+    75%, 90% { transform: rotateX(90deg) rotateY(0deg) translate(-48px, -120px) translateZ(100px) scale(1); }
+    100% { transform: rotateX(90deg) rotateY(0deg) translate(-48px, -120px) translateZ(100px) scale(0); }
+}
+
+@keyframes sground-shine {
+    0%, 70% { opacity: 0; }
+    75%, 87% { opacity: 0.2; }
+    100% { opacity: 0; }
+}
+
+@keyframes smask {
+    0%, 65% { opacity: 0; }
+    66%, 100% { opacity: 1; }
+}
+
+/* 3 — Fast services: glowing chip (Cksunandh/loud-crab-37, label switched to M5) */
+.mchip {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    background: linear-gradient(135deg, #1e1e24 10%, #050505 60%);
+    background-size: 200% 200%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    animation: mchip-shift 5s ease-in-out infinite;
+}
+
+.mchip .mchip-logo {
+    display: inline-block;
+    vertical-align: baseline;
+    user-select: none;
+    font-size: 44px;
+    color: #fff;
+    background-image: linear-gradient(to right, #626262, #fff);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    font-weight: 700;
+}
+
+.mchip .mchip-logo svg {
+    margin-right: -6px;
+    width: 44px;
+    height: 44px;
+    vertical-align: -2px;
+}
+
+.mchip::before,
+.mchip::after {
+    --size: 4px;
+    content: "";
+    position: absolute;
+    top: calc(var(--size) / -2);
+    left: calc(var(--size) / -2);
+    width: calc(100% + var(--size));
+    height: calc(100% + var(--size));
+    background: radial-gradient(circle at 0 0, hsl(27deg 93% 60%), transparent),
+        radial-gradient(circle at 100% 0, #00a6ff, transparent),
+        radial-gradient(circle at 0 100%, #ff0056, transparent),
+        radial-gradient(circle at 100% 100%, #6500ff, transparent);
+}
+
+.mchip::after {
+    --size: 2px;
+    z-index: -1;
+}
+
+.mchip::before {
+    --size: 10px;
+    z-index: -2;
+    filter: blur(12px);
+    animation: mchip-blur 3s ease-in-out alternate infinite;
+}
+
+@keyframes mchip-blur {
+    to {
+        filter: blur(20px);
+        transform: scale(1.05);
+    }
+}
+
+@keyframes mchip-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 4 — Anywhere access: rotating earth + twinkling stars (Lakshay-art/soft-dingo-98) */
+.earthball {
+    height: 140px;
+    width: 140px;
+    position: relative;
+    background: url("earth.jpg");
+    background-size: cover;
+    background-position: left;
+    border-radius: 50%;
+    animation: earthRotate 30s linear 0s infinite;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2), -5px 0 8px #c3f4ff inset,
+        15px 2px 25px #000 inset, -24px -2px 34px rgba(195, 244, 255, 0.6) inset,
+        140px 0 44px rgba(0, 0, 0, 0.4) inset, 90px 0 38px rgba(0, 0, 0, 0.67) inset;
+}
+
+@keyframes earthRotate {
+    0% { background-position: 0 0; }
+    100% { background-position: 400px 0; }
+}
+
+.cstar {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    z-index: 1;
+}
+
+.cstar-row {
+    display: flex;
+    position: relative;
+}
+
+.cc-b,
+.cc-b2,
+.cc-t,
+.cc-t2 {
+    width: 4px;
+    height: 5px;
+    overflow: hidden;
+    position: relative;
+}
+
+.cc-b::before,
+.cc-b2::before,
+.cc-t::before,
+.cc-t2::before {
+    content: "";
+    display: block;
+    width: 200%;
+    height: 200%;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.cc-b::before { bottom: 0; left: 0; box-shadow: -5px 5px 0 0 #fff; }
+.cc-b2::before { bottom: 0; right: 0; box-shadow: 5px 5px 0 0 #fff; }
+.cc-t::before { top: 0; left: 0; box-shadow: -5px -5px 0 0 #fff; }
+.cc-t2::before { top: 0; right: 0; box-shadow: 5px -5px 0 0 #fff; }
+
+.cst1 { left: 12%; top: 18%; animation: twinkling 3s infinite; }
+.cst2 { left: 8%; top: 62%; animation: twinkling 2s infinite; }
+.cst3 { left: 84%; top: 24%; animation: twinkling 4s infinite; }
+.cst4 { left: 74%; top: 74%; animation: twinkling 3s infinite; }
+.cst5 { left: 30%; top: 8%; animation: twinkling 1.5s infinite; }
+.cst6 { left: 62%; top: 6%; animation: twinkling 4s infinite; }
+.cst7 { left: 90%; top: 60%; animation: twinkling 2s infinite; }
+
+@keyframes twinkling {
+    0%, 100% { opacity: 0.1; }
+    50% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ad-box,
+    .stack3d,
+    .stack3d *,
+    .mchip,
+    .mchip::before,
+    .earthball,
+    .cstar {
+        animation: none !important;
+    }
+}

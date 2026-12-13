@@ -4885,3 +4885,100 @@ button.project-link {
         gap: 1.25rem;
     }
 }
+
+/* Jelly "squish" CTA card (adapted from uiverse.io/Samalander0/sweet-eel-98, MIT) */
+.jelly-card {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    min-height: 17.5rem;
+    background: #fff480;
+    color: #0c0c0d;
+    position: relative;
+    border-radius: 2.5em;
+    padding: 2em;
+    text-decoration: none;
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.jelly-card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 5em;
+    height: 100%;
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.jelly-card-top,
+.jelly-card-bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.jelly-card-top p,
+.jelly-card-top .jelly-card-title,
+.jelly-card-bottom p,
+.jelly-card-bottom .jelly-card-title {
+    margin: 0;
+}
+
+.jelly-card-title {
+    font-weight: 700;
+}
+
+.jelly-card-top p,
+.jelly-card-bottom p {
+    font-weight: 600;
+}
+
+.jelly-card-bottom {
+    align-items: flex-end;
+}
+
+.jelly-card-bottom svg {
+    display: block;
+    width: 2em;
+    height: 2em;
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.jelly-card-image {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    pointer-events: none;
+}
+
+.jelly-card-image svg {
+    width: 4em;
+    height: 4em;
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.jelly-card:hover {
+    cursor: pointer;
+    transform: scale(0.97);
+}
+
+.jelly-card:hover .jelly-card-content {
+    transform: scale(0.96);
+}
+
+.jelly-card:hover .jelly-card-image svg {
+    transform: scale(1.05) rotate(-4deg);
+}
+
+.jelly-card:hover .jelly-card-bottom svg {
+    transform: translate(2px, -2px);
+}
+
+.jelly-card:active {
+    transform: scale(0.9);
+}
+
+.jelly-card:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 5px;
+}

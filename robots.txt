@@ -4,6 +4,8 @@
 
 User-agent: *
 Allow: /
+Clean-param: via&ref&from&utm_source&utm_medium&utm_campaign&utm_term&utm_content /
+Clean-param: v /
 
 # --- Google Search & Gemini / AI Overviews ---
 User-agent: Googlebot
@@ -39,6 +41,7 @@ Allow: /
 
 User-agent: YandexAdditionalBot
 Allow: /
+Clean-param: via&ref&from&utm_source&utm_medium&utm_campaign&utm_term&utm_content&v /
 
 # --- OpenAI / ChatGPT Search ---
 User-agent: GPTBot

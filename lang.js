@@ -73,6 +73,11 @@
         if (via) hit(via);
     }
 
+    function isCrawler() {
+        var ua = navigator.userAgent || '';
+        return /bot|crawler|spider|slurp|mediapartners|yandex\w*(images|metrika|webmaster|news|verticals|antivirus|screenshoter|adnet)|baidu|duckduck|applebot|gptbot|chatgpt|oai-search|claude|anthropic|perplexity|ccbot|meta-external|duckassist|youbot|cohere|bytespider|amazonbot|inspectiontool|headless|lighthouse|pagespeed|pingdom|uptime|fetcher|whatsapp|facebookexternalhit|discordbot|slackbot|vkshare|pinterest/i.test(ua);
+    }
+
     var page = currentLang();
     var saved = savedLang();
     var preferred = saved || browserLang();
@@ -81,7 +86,7 @@
         preferred = page;
     }
 
-    if (preferred !== page) {
+    if (preferred !== page && !isCrawler()) {
         var next = alternate(preferred);
         if (next && next !== location.href) {
             location.replace(withSearch(next));
@@ -89,7 +94,7 @@
         }
     }
 
-    trackVisit();
+    if (!isCrawler()) trackVisit();
 
     // Guard against horizontal pan gestures outside the intentional
     // horizontal scroll strips being consumed as browser history navigation.

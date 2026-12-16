@@ -24,7 +24,7 @@ export function HomePage({ lang }: { lang: Lang }) {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden">
-        {/* mobile backdrop */}
+        {/* backdrop image */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={asset("/img/hero-hills.webp")}
@@ -32,24 +32,22 @@ export function HomePage({ lang }: { lang: Lang }) {
           aria-hidden
           className="absolute inset-0 h-full w-full object-cover md:hidden"
         />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={asset("/img/hero-hills-wide.webp")}
+          alt=""
+          aria-hidden
+          className="absolute inset-0 hidden h-full w-full object-cover md:block"
+        />
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0 md:hidden"
+          className="pointer-events-none absolute inset-0"
           style={{
             backgroundImage:
               "linear-gradient(180deg, rgba(255,255,255,.55) 0%, rgba(255,255,255,0) 40%, rgba(255,255,255,0) 86%, rgba(253,253,253,.75) 100%)",
           }}
         />
-        {/* desktop backdrop */}
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 max-md:hidden"
-          style={{
-            backgroundImage:
-              "linear-gradient(180deg, #dbe4f5 0%, #e2e9f6 25%, #ecf0f9 55%, #f8f9fc 85%, #fdfdfd 100%)",
-          }}
-        />
-        <div className="page-wrap relative flex min-h-[560px] flex-col items-center justify-center gap-7 py-20 text-center max-md:h-[640px] max-md:min-h-0 max-md:justify-between max-md:px-5 max-md:pt-[68px] max-md:pb-16 md:min-h-[640px]">
+        <div className="page-wrap relative flex min-h-[560px] flex-col items-center justify-between gap-7 py-20 text-center max-md:h-[640px] max-md:min-h-0 max-md:px-5 max-md:pt-[68px] max-md:pb-16 md:h-[680px] md:min-h-0 md:pt-24 md:pb-16">
           <div className="flex flex-col items-center gap-7 max-md:gap-4">
             <h1 className="max-w-[820px] text-48 font-medium max-md:text-[27px] max-md:leading-[33px] max-md:text-[#101418]">
               {t.heroTitle.split("|").map((line) => (

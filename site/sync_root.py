@@ -57,4 +57,20 @@ for rel, (to, lang) in legacy.items():
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(STUB.format(to=to, lang=lang), encoding="utf-8")
 
+# Mirror `__next.<id>/<route>/__PAGE__.txt` payloads to the flat
+# `__next.<id>.<route>.__PAGE__.txt` names the Next client requests —
+# GitHub Pages has no rewrite layer, so the flat files must exist.
+import re
+mirrored = 0
+for d in ROOT.rglob("__next.*"):
+    if not d.is_dir():
+        continue
+    for f in d.rglob("*"):
+        if not f.is_file():
+            continue
+        flat = d.parent / (d.name + "." + str(f.relative_to(d)).replace("\\", ".").replace("/", "."))
+        flat.write_bytes(f.read_bytes())
+        mirrored += 1
+print("mirrored", mirrored, "rsc payload files")
+
 print("synced", len(list(OUT.iterdir())), "items to root")

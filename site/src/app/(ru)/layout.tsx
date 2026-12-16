@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: "%s | MELNI APPS",
   },
   description:
-    "Студия продуктовой разработки и прикладного ИИ под руководством Леонида Мельничука. Веб-платформы, приложения iOS и Android, CRM и интеграции LLM.",
+    "Студия продуктовой разработки и прикладного ИИ. Проектируем и запускаем платформы, приложения и CRM.",
   alternates: {
     canonical: "https://melniapps.com/ru/",
     languages: { en: "https://melniapps.com/", ru: "https://melniapps.com/ru/" },

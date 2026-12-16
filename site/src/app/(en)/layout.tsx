@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: "%s | MELNI APPS",
   },
   description:
-    "Full-cycle product development and applied AI studio led by Leonid Melnichuk. Web platforms, iOS & Android apps, custom CRMs and LLM integrations.",
+    "A full-cycle product development and applied AI studio. We design and ship platforms, apps and CRM.",
   alternates: {
     canonical: "https://melniapps.com/",
     languages: { en: "https://melniapps.com/", ru: "https://melniapps.com/ru/" },

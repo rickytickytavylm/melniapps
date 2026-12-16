@@ -18,7 +18,7 @@ export const ui = {
     navMenu: "Menu",
     tgCta: "Message on Telegram",
     heroKicker: "Product development studio",
-    heroTitle: "Apps built to change lives",
+    heroTitle: "Apps built to|change lives",
     heroLead:
       "A full-cycle product development and applied AI studio. We design and ship platforms, apps and CRM.",
     heroPrimary: "Discuss a project",
@@ -154,7 +154,7 @@ export const ui = {
     navMenu: "Меню",
     tgCta: "Написать в Telegram",
     heroKicker: "Студия продуктовой разработки",
-    heroTitle: "Приложения, которые меняют жизни",
+    heroTitle: "Приложения, которые|меняют жизни",
     heroLead:
       "Студия продуктовой разработки и прикладного ИИ. Проектируем и запускаем платформы, приложения и CRM.",
     heroPrimary: "Обсудить проект",

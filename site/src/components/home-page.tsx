@@ -24,37 +24,55 @@ export function HomePage({ lang }: { lang: Lang }) {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden">
+        {/* mobile backdrop */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={asset("/img/hero-hills.webp")}
+          alt=""
+          aria-hidden
+          className="absolute inset-0 h-full w-full object-cover md:hidden"
+        />
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0"
+          className="pointer-events-none absolute inset-0 md:hidden"
+          style={{
+            backgroundImage:
+              "linear-gradient(180deg, rgba(255,255,255,.55) 0%, rgba(255,255,255,0) 40%, rgba(255,255,255,0) 82%, rgba(253,253,253,.9) 100%)",
+          }}
+        />
+        {/* desktop backdrop */}
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 max-md:hidden"
           style={{
             backgroundImage:
               "linear-gradient(180deg, #dbe4f5 0%, #e2e9f6 25%, #ecf0f9 55%, #f8f9fc 85%, #fdfdfd 100%)",
           }}
         />
-        <div className="page-wrap relative flex min-h-[560px] flex-col items-center justify-center gap-7 py-20 text-center md:min-h-[640px]">
-          <p className="chip">{t.heroKicker}</p>
-          <h1 className="max-w-[820px] text-48 font-medium max-md:text-[32px] max-md:leading-[38px]">
-            {t.heroTitle}
-          </h1>
-          <p className="max-w-[640px] text-18 leading-[28px] text-[#4b4d52] max-md:text-16 max-md:leading-[24px]">
-            {tie(t.heroLead)}
-          </p>
-          <div className="flex w-full max-w-[460px] flex-col gap-3 sm:flex-row">
-            <a
-              href={TG}
-              target="_blank"
-              rel="noopener"
-              className="lime-control flex h-[54px] flex-1 items-center justify-center rounded-[12px] px-6 text-16 font-medium"
-            >
-              {t.heroPrimary}
-            </a>
-            <a
-              href="#work"
-              className="ghost-control flex h-[54px] flex-1 items-center justify-center rounded-[12px] bg-white/70 px-6 text-16 font-medium"
-            >
-              {t.heroSecondary}
-            </a>
+        <div className="page-wrap relative flex min-h-[560px] flex-col items-center justify-center gap-7 py-20 text-center max-md:min-h-[100svh] max-md:justify-start max-md:gap-0 max-md:px-5 max-md:pt-[72px] max-md:pb-12 md:min-h-[640px]">
+          <div className="flex flex-col items-center gap-7 max-md:gap-5">
+            <h1 className="max-w-[820px] text-48 font-medium max-md:text-[30px] max-md:leading-[36px] max-md:text-[#101418]">
+              {t.heroTitle}
+            </h1>
+            <p className="max-w-[640px] text-18 leading-[28px] text-[#4b4d52] max-md:text-15 max-md:leading-[23px] max-md:text-[#101418]/80">
+              {tie(t.heroLead)}
+            </p>
+            <div className="flex w-full max-w-[460px] gap-3 max-md:max-w-none">
+              <a
+                href={TG}
+                target="_blank"
+                rel="noopener"
+                className="lime-control hero-btn-primary flex h-[54px] flex-1 items-center justify-center rounded-[12px] px-6 text-16 font-medium max-md:h-[46px] max-md:rounded-full max-md:px-3 max-md:text-[14px] max-md:whitespace-nowrap"
+              >
+                {t.heroPrimary}
+              </a>
+              <a
+                href="#work"
+                className="ghost-control hero-btn-ghost flex h-[54px] flex-1 items-center justify-center rounded-[12px] bg-white/70 px-6 text-16 font-medium max-md:h-[46px] max-md:rounded-full max-md:px-3 max-md:text-[14px] max-md:whitespace-nowrap"
+              >
+                {t.heroSecondary}
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -137,9 +155,9 @@ export function HomePage({ lang }: { lang: Lang }) {
       {/* Recognition */}
       <section id="awards" className="page-wrap scroll-mt-20 py-14 md:py-20">
         <SectionHead num={t.awardsNum} title={t.awardsTitle} lede={t.awardsLede} />
-        <div className="mt-10 grid gap-5 md:grid-cols-3">
+        <div className="-mx-4 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 md:mx-0 md:grid md:grid-cols-3 md:gap-5 md:overflow-visible md:px-0 md:pb-0">
           {t.awards.map((a) => (
-            <div key={a.title} className="card overflow-hidden">
+            <div key={a.title} className="card w-[78vw] max-w-[320px] shrink-0 snap-start overflow-hidden md:w-auto md:max-w-none">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={asset(a.img)} alt={a.title} loading="lazy" className="aspect-[16/9] w-full object-cover" />
               <div className="p-5">
@@ -216,7 +234,7 @@ export function HomePage({ lang }: { lang: Lang }) {
             src={asset("/img/leonid.webp")}
             alt={lang === "ru" ? "Леонид Мельничук" : "Leonid Melnichuk"}
             loading="lazy"
-            className="aspect-square w-[160px] rounded-[16px] object-cover md:w-[220px]"
+            className="aspect-square w-full rounded-[16px] object-cover md:w-[220px]"
           />
           <div>
             <p className="section-num">{t.aboutNum}</p>

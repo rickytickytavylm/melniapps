@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/1wvptmvfjp5z8.css","style"]
+:HL["/_next/static/chunks/104c1v_q00bln.css","style"]
 :HL["/_next/static/media/97a78206ed85b31a.p.1e_pik6192kxu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/e1a8515cf5fc1402.p.27fm4ooyvwe1g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"delete-account","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
-0:{"b":"j8omNgLEN-40Videiy1Ou","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"4t6lt82d6VqUH54oGM6dA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

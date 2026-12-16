@@ -49,14 +49,14 @@ export function HomePage({ lang }: { lang: Lang }) {
               "linear-gradient(180deg, #dbe4f5 0%, #e2e9f6 25%, #ecf0f9 55%, #f8f9fc 85%, #fdfdfd 100%)",
           }}
         />
-        <div className="page-wrap relative flex min-h-[560px] flex-col items-center justify-center gap-7 py-20 text-center max-md:h-[640px] max-md:min-h-0 max-md:justify-between max-md:px-5 max-md:pt-[68px] max-md:pb-10 md:min-h-[640px]">
+        <div className="page-wrap relative flex min-h-[560px] flex-col items-center justify-center gap-7 py-20 text-center max-md:h-[640px] max-md:min-h-0 max-md:justify-between max-md:px-5 max-md:pt-[68px] max-md:pb-16 md:min-h-[640px]">
           <div className="flex flex-col items-center gap-7 max-md:gap-4">
             <h1 className="max-w-[820px] text-48 font-medium max-md:text-[27px] max-md:leading-[33px] max-md:text-[#101418]">
               {t.heroTitle.split("|").map((line) => (
               <span key={line} className="block">{line}</span>
             ))}
             </h1>
-            <p className="max-w-[640px] text-18 leading-[28px] text-[#4b4d52] max-md:max-w-[330px] max-md:text-[14px] max-md:leading-[21px] max-md:text-[#101418]/80">
+            <p className="max-w-[640px] text-18 leading-[28px] text-[#4b4d52] max-md:max-w-[330px] max-md:mt-2 max-md:text-[14px] max-md:leading-[21px] max-md:text-[#101418]/80">
               {tie(t.heroLead)}
             </p>
           </div>

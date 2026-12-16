@@ -1,0 +1,924 @@
+{
+ "en": {
+  "fides-et-ratio": {
+   "title": "A digital home for a community.",
+   "eyebrow": "Fides et Ratio",
+   "lede": "A mobile platform for Russian-speaking Catholics: over five hundred audio recordings on the Catechism, daily readings, homilies, live Radio Maria broadcast, and an AI study companion.",
+   "imgs": [
+    [
+     "../../fides-mock.webp",
+     "Fides et Ratio"
+    ]
+   ],
+   "facts": [
+    [
+     "Product type",
+     "Mobile media platform"
+    ],
+    [
+     "Platform",
+     "iOS"
+    ],
+    [
+     "Role",
+     "End-to-end engineering"
+    ],
+    [
+     "Stack",
+     "Mobile client, backend, audio streaming, AI"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Challenge",
+     "p": [
+      "Prayers, homilies, Catechism lectures, and Catholic radio had long lived across scattered websites and archives. The goal was to bring them together into a single, dignified mobile application designed for daily listening and reading."
+     ],
+     "li": []
+    },
+    {
+     "h": "Inside the app",
+     "p": [],
+     "li": [
+      "Over 500 audio lessons on the Catechism of the Catholic Church with automatic progress saving, alongside homilies and audio prayers.",
+      "Live Radio Maria streaming with broadcast schedules, short vertical videos, and full-length lectures.",
+      "Daily quotes from the saints, Church news, and an AI assistant grounded in Catholic teaching."
+     ]
+    },
+    {
+     "h": "Engineering",
+     "p": [
+      "iOS application with background audio playback, video streaming, light and dark themes, a content management backend, and an AI assistant connected to doctrinal sources."
+     ],
+     "li": []
+    },
+    {
+     "h": "Delivery",
+     "p": [
+      "Free and ad-free, published on the Russian App Store, with an English edition in preparation."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "kira-ai": {
+   "title": "Intelligence built into the product.",
+   "eyebrow": "Kira AI",
+   "lede": "A multipurpose AI assistant for digital platforms and organizations. It handles initial consultations, helps people navigate programs, and supports students through course material.",
+   "imgs": [
+    [
+     "../../kira-desk.webp",
+     "Kira AI on a laptop"
+    ],
+    [
+     "../../kira-phone.webp",
+     "Kira AI on a phone"
+    ]
+   ],
+   "facts": [
+    [
+     "Product type",
+     "AI system and web service"
+    ],
+    [
+     "Platform",
+     "Web and Telegram"
+    ],
+    [
+     "Role",
+     "Architecture, engineering, launch"
+    ],
+    [
+     "Stack",
+     "LLM integration, dialogue logic, backend services"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Challenge",
+     "p": [
+      "People arriving at an educational or care platform rarely know which format fits their situation. A generic support widget only adds friction. The goal was to build a calm, reliable assistant that understands context, answers substantive questions, and guides each person toward a clear next step."
+     ],
+     "li": []
+    },
+    {
+     "h": "How it works in practice",
+     "p": [],
+     "li": [
+      "Private, around-the-clock conversations in multiple languages without rigid intake forms.",
+      "Thoughtful matching to the right program or consultation based on the actual situation described.",
+      "Guided work with course materials and assignments, with a clean handoff to a human coordinator when needed."
+     ]
+    },
+    {
+     "h": "Engineering",
+     "p": [
+      "The web application and Telegram bot share a common backend and domain layer. The language model is grounded in the organization's programs, rules, and boundaries rather than left to improvise. One live deployment powers Dr. Shurov's School, where Dr. Vasily Shurov is the project partner while the platform architecture and AI engineering are built by MELNI APPS."
+     ],
+     "li": []
+    },
+    {
+     "h": "Delivery",
+     "p": [
+      "Kira AI is in active production on the web at kira-ai.online and on Telegram."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "leo-recovery": {
+   "title": "Recovery, one day at a time.",
+   "eyebrow": "Leo Recovery",
+   "lede": "An original mobile app for people overcoming addiction and for their families: a structured course of over thirty chapters, an emotion journal, guided audio practices, and a 24/7 AI companion.",
+   "imgs": [
+    [
+     "../../leo-mock.webp",
+     "Leo Recovery"
+    ]
+   ],
+   "facts": [
+    [
+     "Product type",
+     "Original product"
+    ],
+    [
+     "Platform",
+     "iOS and Android"
+    ],
+    [
+     "Role",
+     "Concept, design, engineering"
+    ],
+    [
+     "Stack",
+     "React Native, Expo, backend services, AI"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Challenge",
+     "p": [
+      "Recovery happens between appointments, in ordinary hours when cravings or anxiety hit. People in recovery and their loved ones needed a calm, private tool they could open at any hour without judgment."
+     ],
+     "li": []
+    },
+    {
+     "h": "Inside the app",
+     "p": [],
+     "li": [
+      "Over thirty chapters of practical theory on addiction and codependency, paired with speaker stories and short daily videos.",
+      "A sobriety counter and an emotion journal that helps spot recurring triggers and patterns.",
+      "Audio practices for acute moments and an AI assistant tuned to the context of recovery."
+     ]
+    },
+    {
+     "h": "Engineering",
+     "p": [
+      "Cross-platform mobile application built with React Native and Expo, persistent user state, audio playback, push notifications, and a secure backend connecting the app to the language model."
+     ],
+     "li": []
+    },
+    {
+     "h": "Delivery",
+     "p": [
+      "Published on the App Store and featured among the Top 10 Products of the Day on Product Hunt."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "loza": {
+   "title": "A community, built as a product.",
+   "eyebrow": "Loza",
+   "lede": "A dedicated web platform for parents of teenagers: psychologist-led lectures, a curated media library, member discussions, and an integrated AI assistant in a calm, coherent interface.",
+   "imgs": [
+    [
+     "../../loza-desk.webp",
+     "Loza on a laptop"
+    ],
+    [
+     "../../loza-phone.webp",
+     "Loza on a phone"
+    ]
+   ],
+   "facts": [
+    [
+     "Product type",
+     "Community web platform"
+    ],
+    [
+     "Platform",
+     "Web"
+    ],
+    [
+     "Role",
+     "End-to-end engineering"
+    ],
+    [
+     "Stack",
+     "Member accounts, media library, chat, CRM, AI"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Challenge",
+     "p": [
+      "Member communities often end up scattered across third-party tools: videos on one service, chat in a messenger, access managed by hand. Loza needed a single, quiet environment where parents could read, watch, and talk without friction."
+     ],
+     "li": []
+    },
+    {
+     "h": "What members get",
+     "p": [],
+     "li": [
+      "A unified club feed and a structured media library of lectures, practices, and film discussions.",
+      "Direct conversation with other parents and club psychologists inside the platform.",
+      "Personal accounts with saved progress and immediate access to an in-product AI assistant."
+     ]
+    },
+    {
+     "h": "Engineering",
+     "p": [
+      "Full-stack web application with Yandex OAuth, membership and access control, media delivery, real-time community rooms, AI integration, and an internal CRM for the editorial team."
+     ],
+     "li": []
+    },
+    {
+     "h": "Delivery",
+     "p": [
+      "The platform is live in production at lozapsy.help."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "ruscatholic": {
+   "title": "Twelve years of heritage. A new digital platform.",
+   "eyebrow": "RusCatholic",
+   "lede": "A Catholic media portal of the Archdiocese of the Mother of God in Moscow, published since 2014 and rebuilt in 2026 as one place for news, sound, picture, a library, and questions of faith.",
+   "imgs": [
+    [
+     "../../ruscatholic-desk.webp",
+     "RusCatholic on a laptop"
+    ],
+    [
+     "../../ruscatholic-phone.webp",
+     "RusCatholic on a phone"
+    ]
+   ],
+   "facts": [],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Challenge",
+     "p": [
+      "The task was to turn a media portal with a long editorial life into a modern product, keep its voice, and make news, audio, video, photography, and the library one continuous place to read and listen rather than a row of separate rooms."
+     ],
+     "li": []
+    },
+    {
+     "h": "Product",
+     "p": [],
+     "li": [
+      "An editorial desk: news, articles, interviews, and signed columns.",
+      "Multimedia: an audio platform and podcasts, video, and a photo library.",
+      "A digital library, the liturgical calendar, an events guide, and thematic sections for study.",
+      "An assistant for questions of faith, inside the same product.",
+      "A phone-ready interface that can be installed on the home screen."
+     ]
+    },
+    {
+     "h": "Engineering",
+     "p": [
+      "MELNI APPS took part in the new version: the public interface, the technical build, and the newsroom's own workspace for publishing. Articles, audio, video, and photographs sit in one system. The site follows the screen in front of the reader and can be installed as an app. The assistant is part of the platform, not a widget parked beside it."
+     ],
+     "li": []
+    },
+    {
+     "h": "Delivery",
+     "p": [
+      "The renewed platform was presented on 1 November 2026 in Moscow, during the presentation of the digital Catholic ecosystem. It is live at ruscatholic.org and at рускатолик.рф."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "teni": {
+   "title": "Beyond the event website.",
+   "eyebrow": "Teni Championship",
+   "lede": "A web system for a stage and pole-art championship in Moscow: a theatrical public site, online registration with video submissions, and an internal CRM for the organizing committee.",
+   "imgs": [
+    [
+     "../../teni.webp",
+     "Teni Championship"
+    ]
+   ],
+   "facts": [
+    [
+     "Product type",
+     "Event platform and CRM"
+    ],
+    [
+     "Platform",
+     "Web"
+    ],
+    [
+     "Role",
+     "Design, backend, CRM"
+    ],
+    [
+     "Stack",
+     "Public site, intake flow, applicant database"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Challenge",
+     "p": [
+      "A national stage-art competition at the Golden Ring Theatre needed more than a poster page. It had to present categories, judging criteria, and the 400,000 ₽ prize fund clearly, collect applications with qualification videos, and give the organizers a structured workspace to review every entry."
+     ],
+     "li": []
+    },
+    {
+     "h": "How it works",
+     "p": [],
+     "li": [
+      "A dark, stage-lit public website detailing the schedule, rules, categories, and judging panel.",
+      "A step-by-step registration flow for performers submitting qualification videos.",
+      "A private CRM where the organizing team reviews submissions, tracks statuses, and manages participant records."
+     ]
+    },
+    {
+     "h": "Engineering",
+     "p": [
+      "A unified build combining a responsive public frontend, backend API, applicant database, and an internal management interface."
+     ],
+     "li": []
+    },
+    {
+     "h": "Delivery",
+     "p": [
+      "The platform is live and accepting entries for the November 2026 championship in Moscow."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "vostok-factory": {
+   "title": "A century of production, presented with care.",
+   "eyebrow": "Vostok Factory",
+   "lede": "Official website and product catalog for one of the oldest confectionery manufacturers in the Zabaykalsky region, making sweets in Chita since 1910.",
+   "imgs": [
+    [
+     "../../vostok.webp",
+     "Vostok Factory"
+    ]
+   ],
+   "facts": [
+    [
+     "Product type",
+     "Corporate website and catalog"
+    ],
+    [
+     "Platform",
+     "Web"
+    ],
+    [
+     "Role",
+     "Design, engineering, CRM"
+    ],
+    [
+     "Stack",
+     "Product catalog, storefront, inventory management"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Challenge",
+     "p": [
+      "A manufacturer with more than a century of history and over 140 confectionery items needed a modern digital presence that respected its heritage while giving retail customers and partners a clear, fast catalog."
+     ],
+     "li": []
+    },
+    {
+     "h": "What was built",
+     "p": [],
+     "li": [
+      "A warm editorial layout rooted in the factory's history since 1910.",
+      "A structured catalog of cakes, pastries, and the factory's own candy line.",
+      "Dedicated sections for the signature store, company history, and wholesale inquiries."
+     ]
+    },
+    {
+     "h": "Engineering",
+     "p": [
+      "Responsive web frontend, structured catalog architecture, backend services, and an internal CRM for managing the product line and customer orders."
+     ],
+     "li": []
+    },
+    {
+     "h": "Delivery",
+     "p": [
+      "The website is live at фабрика-восток.рф."
+     ],
+     "li": []
+    }
+   ]
+  }
+ },
+ "ru": {
+  "fides-et-ratio": {
+   "title": "Духовная традиция в современной форме.",
+   "eyebrow": "Fides et Ratio",
+   "lede": "Мобильное приложение для русскоязычных католиков: более пятисот аудиозаписей курса по Катехизису, ежедневные чтения, проповеди, прямой эфир «Радио Мария» и справочный ИИ-помощник.",
+   "imgs": [
+    [
+     "../../../fides-mock.webp",
+     "Fides et Ratio"
+    ]
+   ],
+   "facts": [
+    [
+     "Формат",
+     "Мобильная медиаплатформа"
+    ],
+    [
+     "Среда",
+     "iOS"
+    ],
+    [
+     "Роль",
+     "Полный цикл разработки"
+    ],
+    [
+     "Основа",
+     "Мобильный клиент, серверная часть, потоковое аудио, ИИ"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Задача",
+     "p": [
+      "Тексты молитв, записи проповедей, катехизические беседы и католическое радио годами существовали на разных сайтах и в разрозненных папках. Хотелось собрать их в одном приложении со строгим, достойным оформлением, чтобы человек мог слушать и читать в дороге, дома или перед сном."
+     ],
+     "li": []
+    },
+    {
+     "h": "Что собрано в приложении",
+     "p": [],
+     "li": [
+      "Полный аудиокурс по Катехизису Католической Церкви с сохранением места прослушивания, проповеди и аудиомолитвы.",
+      "Прямое вещание «Радио Мария», расписание передач, вертикальные ролики и полноформатные лекции.",
+      "Ежедневные цитаты святых, церковные новости и ИИ-помощник для вдумчивых вопросов о вероучении и Писании."
+     ]
+    },
+    {
+     "h": "Инженерное решение",
+     "p": [
+      "Мобильное приложение с фоновым воспроизведением звука, видеоплеером, светлой и тёмной темой, серверной системой управления медиабиблиотекой и подключением языковой модели, опирающейся на учение Церкви."
+     ],
+     "li": []
+    },
+    {
+     "h": "Результат",
+     "p": [
+      "Приложение бесплатно, не содержит рекламы и доступно в российском App Store."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "kira-ai": {
+   "title": "Искусственный интеллект внутри сервиса.",
+   "eyebrow": "Kira AI",
+   "lede": "Многозадачный ИИ-помощник для цифровых платформ и организаций. Берёт на себя первичную консультацию, помогает ориентироваться в программах и сопровождает учеников по ходу курса.",
+   "imgs": [
+    [
+     "../../../kira-desk.webp",
+     "Kira AI на ноутбуке"
+    ],
+    [
+     "../../../kira-phone.webp",
+     "Kira AI на телефоне"
+    ]
+   ],
+   "facts": [
+    [
+     "Формат",
+     "ИИ-система и веб-сервис"
+    ],
+    [
+     "Среда",
+     "Веб и Telegram"
+    ],
+    [
+     "Роль",
+     "Архитектура, разработка, запуск"
+    ],
+    [
+     "Основа",
+     "Языковые модели, сценарная логика, серверная часть"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Задача",
+     "p": [
+      "Человеку, который обращается за помощью или приходит на учебную платформу, трудно сразу разобраться в форматах программ и материалах. Обычный чат-бот со стандартными отписками здесь не годится: требовался вдумчивый собеседник, который ведёт диалог по делу, держит контекст и аккуратно подводит к нужному решению."
+     ],
+     "li": []
+    },
+    {
+     "h": "Как устроена работа пользователя",
+     "p": [],
+     "li": [
+      "Спокойный анонимный диалог круглосуточно, на нескольких языках и без формальных анкет.",
+      "Подбор подходящего формата участия или помощи по сути описанной ситуации, а не по жёсткому дереву кнопок.",
+      "Разбор учебных заданий и материалов курса прямо внутри платформы, с бережным переводом на живого куратора, когда нужен человек."
+     ]
+    },
+    {
+     "h": "Инженерное решение",
+     "p": [
+      "Система объединяет веб-интерфейс и Telegram-бота на общей серверной логике. Языковая модель включена в предметный контекст организации: знает расписание, программы, правила и границы своей роли. Отдельное действующее внедрение работает для образовательной платформы «Школа доктора Шурова», где доктор Василий Шуров выступает партнёром проекта, а вся техническая часть и разработка ИИ-ядра выполнены в MELNI APPS."
+     ],
+     "li": []
+    },
+    {
+     "h": "Результат",
+     "p": [
+      "Сервис запущен в промышленную эксплуатацию и круглосуточно принимает обращения на сайте kira-ai.online и в Telegram."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "leo-recovery": {
+   "title": "Опора на пути к трезвости.",
+   "eyebrow": "Leo Recovery",
+   "lede": "Собственное мобильное приложение для людей, преодолевающих зависимость, и их близких: последовательный курс теории, дневник эмоций, аудиопрактики и круглосуточный ИИ-собеседник.",
+   "imgs": [
+    [
+     "../../../leo-mock.webp",
+     "Leo Recovery"
+    ]
+   ],
+   "facts": [
+    [
+     "Формат",
+     "Собственный продукт"
+    ],
+    [
+     "Среда",
+     "iOS и Android"
+    ],
+    [
+     "Роль",
+     "Замысел, дизайн, разработка"
+    ],
+    [
+     "Основа",
+     "React Native, Expo, серверная часть, ИИ"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Задача",
+     "p": [
+      "Работа с зависимостью и созависимостью не укладывается в редкие визиты к специалисту: человеку нужна точка опоры каждый день, особенно в минуты срыва или тревоги. Приложение создавалось как тихий и надёжный спутник, к которому можно обратиться в любой час без страха осуждения."
+     ],
+     "li": []
+    },
+    {
+     "h": "Возможности приложения",
+     "p": [],
+     "li": [
+      "Более тридцати глав прикладной теории, спикерские истории и короткие видеоматериалы на каждый день.",
+      "Счётчик трезвости, дневник чувств и триггеров с разбором повторяющихся сценариев поведения.",
+      "Аудиопрактики для острых состояний и диалог с ИИ-помощником Лео, который помнит контекст восстановления."
+     ]
+    },
+    {
+     "h": "Инженерное решение",
+     "p": [
+      "Кроссплатформенное приложение на React Native и Expo с единой кодовой базой для iOS и Android, синхронизацией пользовательского прогресса, аудиоплеером, пуш-уведомлениями и защищённым серверным контуром для работы с языковой моделью."
+     ],
+     "li": []
+    },
+    {
+     "h": "Результат",
+     "p": [
+      "Приложение опубликовано в App Store и вошло в десятку лучших запусков дня на международной площадке Product Hunt (Top 10 Product of the Day)."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "loza": {
+   "title": "Платформа родительского клуба.",
+   "eyebrow": "Лоза",
+   "lede": "Закрытая веб-платформа для родителей подростков: лекции и разборы психологов, медиатека, живые чаты участников и ИИ-помощник в спокойном, цельном интерфейсе.",
+   "imgs": [
+    [
+     "../../../loza-desk.webp",
+     "Лоза на ноутбуке"
+    ],
+    [
+     "../../../loza-phone.webp",
+     "Лоза на телефоне"
+    ]
+   ],
+   "facts": [
+    [
+     "Формат",
+     "Веб-платформа сообщества"
+    ],
+    [
+     "Среда",
+     "Веб"
+    ],
+    [
+     "Роль",
+     "Полный цикл разработки"
+    ],
+    [
+     "Основа",
+     "Личные кабинеты, медиатека, чаты, CRM, ИИ"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Задача",
+     "p": [
+      "Сообщества такого рода часто распадаются на десяток чужих сервисов: видео лежат в одном месте, переписка идёт в мессенджере, а доступ проверяется вручную. Для «Лозы» требовалось собрать собственный дом, где родитель сразу попадает в понятную среду без суеты и технического шума."
+     ],
+     "li": []
+    },
+    {
+     "h": "Что доступно участнику",
+     "p": [],
+     "li": [
+      "Единая лента клуба и структурированная медиатека с лекциями, практиками и киноклубом.",
+      "Общение с другими родителями и психологами внутри платформы.",
+      "Личный кабинет с сохранением прогресса и быстрым обращением к встроенному ИИ-консультанту."
+     ]
+    },
+    {
+     "h": "Инженерное решение",
+     "p": [
+      "Разработана клиентская и серверная часть платформы, вход через Яндекс и управление доступом по подписке, потоковая подача материалов, внутренние чаты и собственная CRM-система для редакции и кураторов клуба."
+     ],
+     "li": []
+    },
+    {
+     "h": "Результат",
+     "p": [
+      "Платформа запущена и принимает участников по адресу lozapsy.help."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "ruscatholic": {
+   "title": "12 лет истории. Новая цифровая платформа.",
+   "eyebrow": "Рускатолик",
+   "lede": "Информационный проект Архиепархии Божией Матери в Москве. Портал выходит с 2014 года, а в 2026 году собран заново: новости, звук, изображение, библиотека и вопросы веры живут в одном доме.",
+   "imgs": [
+    [
+     "../../../ruscatholic-desk.webp",
+     "Рускатолик на ноутбуке"
+    ],
+    [
+     "../../../ruscatholic-phone.webp",
+     "Рускатолик на телефоне"
+    ]
+   ],
+   "facts": [],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Задача",
+     "p": [
+      "Порталу с долгой редакционной биографией нужно было дать современную форму и не растерять собственный голос. Новости, аудио, видео, фотография и библиотека должны были стать одним пространством для чтения и слушания, а не анфиладой разрозненных разделов."
+     ],
+     "li": []
+    },
+    {
+     "h": "Продукт",
+     "p": [],
+     "li": [
+      "Редакция: новости, статьи, интервью и авторские колонки.",
+      "Мультимедиа: аудио и подкасты, видео, фотогалерея и фотосток.",
+      "Цифровая библиотека, богослужебный календарь, афиша и тематические образовательные разделы.",
+      "Помощник по вопросам веры внутри той же платформы.",
+      "Интерфейс, которым удобно пользоваться с телефона и который можно установить на экран."
+     ]
+    },
+    {
+     "h": "Инженерное решение",
+     "p": [
+      "MELNI APPS участвовала в новой версии портала: публичный интерфейс, техническая сборка и собственная среда, в которой редакция ведёт материалы. Статьи, звук, видео и фотографии держатся в одной системе. Платформа подстраивается под экран и устанавливается на телефон. Помощник встроен в продукт, а не приставлен сбоку."
+     ],
+     "li": []
+    },
+    {
+     "h": "Запуск",
+     "p": [
+      "Обновлённая платформа представлена 1 ноября 2026 года в Москве, на презентации цифровой католической экосистемы. Сайт открыт по адресам ruscatholic.org и рускатолик.рф."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "teni": {
+   "title": "Больше, чем сайт чемпионата.",
+   "eyebrow": "Чемпионат «ТЕНЬ»",
+   "lede": "Цифровая система для всероссийского чемпионата по сценическому искусству в Москве: выразительная публичная витрина, онлайн-регистрация участников и внутренняя CRM-система для оргкомитета.",
+   "imgs": [
+    [
+     "../../../teni.webp",
+     "Чемпионат «ТЕНЬ»"
+    ]
+   ],
+   "facts": [
+    [
+     "Формат",
+     "Веб-платформа и CRM"
+    ],
+    [
+     "Среда",
+     "Веб"
+    ],
+    [
+     "Роль",
+     "Дизайн, серверная часть, CRM"
+    ],
+    [
+     "Основа",
+     "Публичный сайт, анкеты, база заявок, аналитика"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Задача",
+     "p": [
+      "Крупному сценическому первенству в театре «Золотое кольцо» требовалась не просто афиша, а рабочая система: наглядно рассказать о номинациях, правилах отбора и призовом фонде, принять заявки с видеоматериалами и дать организаторам удобный инструмент для их разбора."
+     ],
+     "li": []
+    },
+    {
+     "h": "Как выстроен процесс",
+     "p": [],
+     "li": [
+      "Публичный сайт с положением чемпионата, расписанием этапов, категориями и критериями судейства.",
+      "Пошаговая подача заявки от участника с прикреплением видео для отборочного тура.",
+      "Закрытая CRM-система оргкомитета, где ведётся учёт анкет, статусов отбора и коммуникации с артистами."
+     ]
+    },
+    {
+     "h": "Инженерное решение",
+     "p": [
+      "Единая связка из фронтенда в строгой тёмной эстетике, серверного API, базы данных участников и закрытого рабочего кабинета для организаторов."
+     ],
+     "li": []
+    },
+    {
+     "h": "Результат",
+     "p": [
+      "Сайт открыт по адресу чемпионат-тень.рф и принимает заявки на первенство 2026 года."
+     ],
+     "li": []
+    }
+   ]
+  },
+  "vostok-factory": {
+   "title": "Столетняя история в современном облике.",
+   "eyebrow": "Фабрика «Восток»",
+   "lede": "Официальный сайт и каталог одной из старейших кондитерских фабрик Забайкальского края, которая выпускает сладости в Чите с 1910 года.",
+   "imgs": [
+    [
+     "../../../vostok.webp",
+     "Фабрика «Восток»"
+    ]
+   ],
+   "facts": [
+    [
+     "Формат",
+     "Корпоративный сайт и каталог"
+    ],
+    [
+     "Среда",
+     "Веб"
+    ],
+    [
+     "Роль",
+     "Дизайн, разработка, CRM"
+    ],
+    [
+     "Основа",
+     "Каталог продукции, витрина магазина, управление ассортиментом"
+    ]
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "p": [],
+     "li": []
+    },
+    {
+     "h": "Задача",
+     "p": [
+      "Предприятию с вековой историей и ассортиментом более ста сорока наименований требовалось достойное представительство в сети: сохранить тёплый, классический характер марки и при этом дать покупателям и оптовым партнёрам удобный современный каталог."
+     ],
+     "li": []
+    },
+    {
+     "h": "Что сделано для покупателя",
+     "p": [],
+     "li": [
+      "Спокойное, светлое оформление с уважением к наследию читинской фабрики с 1910 года.",
+      "Наглядный каталог тортов, пирожных и собственной конфетной линии с подробными карточками изделий.",
+      "Разделы о производстве, фирменном магазине и контактах для заказчиков."
+     ]
+    },
+    {
+     "h": "Инженерное решение",
+     "p": [
+      "Адаптивный веб-сайт с продуманной типографикой, быстрой работой каталога, серверной частью и внутренней системой управления ассортиментом и заявками."
+     ],
+     "li": []
+    },
+    {
+     "h": "Результат",
+     "p": [
+      "Сайт работает по адресу фабрика-восток.рф."
+     ],
+     "li": []
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://melniapps.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/company/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/company.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/company.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/ru/company/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/company.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/company.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/delete-account/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/ru/delete-account/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/delete-account/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/privacy.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/privacy.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/work/kira-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/kira-ai/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/kira-ai/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/ru/work/kira-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/kira-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/kira-ai/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/work/ruscatholic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/ruscatholic/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/ruscatholic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/work/ruscatholic/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/ru/work/ruscatholic/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/ruscatholic/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/ruscatholic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/work/ruscatholic/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/work/loza/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/loza/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/loza/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/ru/work/loza/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/loza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/loza/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/work/leo-recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/leo-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/leo-recovery/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/ru/work/leo-recovery/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/leo-recovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/leo-recovery/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/work/fides-et-ratio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/fides-et-ratio/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/fides-et-ratio/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/ru/work/fides-et-ratio/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/fides-et-ratio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/fides-et-ratio/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/work/teni/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/teni/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/teni/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/ru/work/teni/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/teni/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/teni/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/work/vostok-factory/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/vostok-factory/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/vostok-factory/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://melniapps.com/ru/work/vostok-factory/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/work/vostok-factory/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/work/vostok-factory/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/pricing/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/ru/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/pricing/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/terms.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/ru/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://melniapps.com/ru/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://melniapps.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://melniapps.com/terms.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/llms.txt</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://melniapps.com/llms-full.txt</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>

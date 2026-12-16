@@ -1,0 +1,1356 @@
+{
+ "en": [
+  {
+   "id": "dev",
+   "num": "01 / Development & Design",
+   "title": "Development & Design",
+   "note": "Starting rates for an agreed baseline scope of work.",
+   "subs": [
+    "Engineering & Product Build",
+    "Product & Brand Design"
+   ],
+   "rows": [
+    {
+     "n": "Business-card website",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Turnkey landing page",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Multi-page website",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "E-commerce store",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Telegram bot",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Telegram Mini App",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Custom web platform / service",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Mobile application (iOS & Android)",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Startup MVP",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Enhancements to an existing product",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Landing page design",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Multi-page website design",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "App UI/UX design",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Redesign of an existing product",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Brand identity",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Presentation design",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Print design",
+     "p": "from",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "num": "02 / AI & ML",
+   "title": "AI & ML Engineering",
+   "note": "Model APIs, servers, and compute infrastructure are billed separately.",
+   "subs": [],
+   "rows": [
+    {
+     "n": "AI integration into an existing product",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Business AI bot",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Business workflow automation",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Knowledge-grounded AI assistant (RAG)",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "LLM & inference cost optimization",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Tool-using AI agent",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Voice AI assistant",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Private / on-premise LLM deployment",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Model fine-tuning & LoRA adaptation",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Computer vision system",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Multi-agent orchestration",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Recommendation engine",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "AI-native product MVP",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "AI architecture & reliability audit",
+     "p": "from",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "num": "03 / Content, Audio & Video",
+   "title": "Content, Audio & Video",
+   "note": "Final pricing depends on volume and runtime.",
+   "subs": [
+    "Content & Growth",
+    "Audio, Video & AI Voice"
+   ],
+   "rows": [
+    {
+     "n": "Turnkey YouTube Shorts",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Pack of 10 short-form videos",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "YouTube channel growth strategy",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "AI ad creative imagery",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "AI photo shoots",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Promotional video production",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Photo retouching, restoration & enhancement",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Content strategy",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Expressive AI voiceover",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Commercial & presentation voiceover",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Multilingual dubbing & voiceover",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Authorized custom voice clone",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Course & audiobook narration",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Audio & video transcription",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Video chapters & timestamps",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Subtitles & translation",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Structured notes from lectures & interviews",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Long-form to Shorts / Reels repurposing",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Audio cleanup & mastering",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "End-to-end content repurposing",
+     "p": "from",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "num": "04 / Research & Decks",
+   "title": "Research, Data & Business Decks",
+   "note": "Pricing scales with data volume and analytical depth.",
+   "subs": [
+    "Research & Data Engineering",
+    "Presentations & PDF Documents"
+   ],
+   "rows": [
+    {
+     "n": "OSINT — open-source intelligence & analysis",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Deep market, niche & competitor research",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Automated web scraping & data collection",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Automated price & competitor monitoring",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Large-scale data cleaning & structuring",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Website & SEO visibility audit",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Executive PDF presentations",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Investor pitch decks",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Commercial proposals",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Interactive PDF catalogs",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Annual & analytical reports",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Educational guides & digital workbooks",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Data visualization & infographics",
+     "p": "from",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "copy",
+   "num": "05 / Copywriting & Editorial",
+   "title": "Copywriting & Editorial",
+   "note": "Pricing depends on length and editorial depth.",
+   "subs": [],
+   "rows": [
+    {
+     "n": "Long-form & expert articles",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Conversion & advertising copy",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Website & landing page copy",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Social media posts",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Monthly content plan",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Monthly social post bundle",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Video scripts",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Editing & proofreading",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "SEO articles",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Email sequences & newsletters",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Bespoke greetings & card copy",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Keynotes & speechwriting",
+     "p": "from",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "num": "06 / Books & Localization",
+   "title": "Publishing & Localization",
+   "note": "Languages, word count, and format are agreed upfront.",
+   "subs": [
+    "Books & Publishing",
+    "Translation & Localization"
+   ],
+   "rows": [
+    {
+     "n": "Turnkey e-book production",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Ghostwriting from author's materials",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Personalized children's book",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Book illustrations",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Book cover design",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Digital & print book typesetting",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Lectures & interviews adapted into a book",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Pre-publication preparation",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Audiobook production with realistic narration",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Checklists, guides & workbooks",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Document & text translation",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Literary translation",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Layout-preserving presentation translation",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Website & app localization",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Book translation",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Cross-market ad adaptation",
+     "p": "from",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "brand",
+   "num": "07 / Brand & Bespoke",
+   "title": "Brand Assets & Bespoke Projects",
+   "note": "Starting rates for an agreed baseline scope.",
+   "subs": [
+    "Business Add-ons",
+    "Personal & Gift Commissions"
+   ],
+   "rows": [
+    {
+     "n": "Brand & product naming",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Taglines & slogans",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Marketplace product cards",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Marketplace infographics",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Educational course development",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Executive CV & portfolio",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Internal playbooks & SOPs",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Assessments, quizzes & surveys",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Custom gift song",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Family photobook",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Illustrated biographical story",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Personalized fairy tale for a child",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Documentary edit from family archives",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Event invitation design",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Archival photo restoration & colorization",
+     "p": "from",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "seasonal",
+   "num": "08 / Seasonal & Year-End",
+   "title": "Year-End & Seasonal Specials",
+   "note": "Timelines and scope are tailored individually.",
+   "subs": [],
+   "rows": [
+    {
+     "n": "Personalized video greetings",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Corporate holiday videos",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Holiday AI photo shoots",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Seasonal ad creatives",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Digital cards & gift certificates",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Seasonal refresh for an existing site",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Interactive digital advent calendars",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Corporate online games & quizzes",
+     "p": "from",
+     "d": ""
+    },
+    {
+     "n": "Year-in-review presentations",
+     "p": "from",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "custom",
+   "num": "09 / Custom",
+   "title": "Something not on the list?",
+   "note": "Any bespoke scope — estimated after a short call.",
+   "subs": [],
+   "rows": []
+  }
+ ],
+ "ru": [
+  {
+   "id": "dev",
+   "num": "01 / Разработка и дизайн",
+   "title": "Разработка и дизайн",
+   "note": "Стоимость указана за базовый согласованный объём работ.",
+   "subs": [
+    "Разработка",
+    "Дизайн"
+   ],
+   "rows": [
+    {
+     "n": "Сайт-визитка",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Лендинг под ключ",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Многостраничный сайт",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Интернет-магазин",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Telegram-бот",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Telegram Mini App",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Веб-сервис",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Мобильное приложение",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "MVP стартапа",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Доработка существующего проекта",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Дизайн лендинга",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Дизайн многостраничного сайта",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "UI/UX-дизайн приложения",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Редизайн существующего продукта",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Фирменный стиль",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Презентация",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Полиграфия",
+     "p": "от",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "num": "02 / Искусственный интеллект",
+   "title": "Искусственный интеллект",
+   "note": "API, серверы и вычислительные ресурсы оплачиваются отдельно.",
+   "subs": [],
+   "rows": [
+    {
+     "n": "Интеграция ИИ в существующий продукт",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "ИИ-бот для бизнеса",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Автоматизация бизнес-процессов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "ИИ-ассистент с базой знаний (RAG)",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Оптимизация расходов на нейросети",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "ИИ-агент с подключением инструментов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Голосовой ИИ-ассистент",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Развёртывание локальной LLM",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Дообучение моделей (Fine-tuning, LoRA)",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Компьютерное зрение",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Мультиагентные системы",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Рекомендательные системы",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "MVP продукта на базе ИИ",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Аудит архитектуры ИИ-продукта",
+     "p": "от",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "num": "03 / Контент, аудио и видео",
+   "title": "Контент, аудио и видео",
+   "note": "Стоимость зависит от объёма и хронометража.",
+   "subs": [
+    "Контент и продвижение",
+    "Аудио, видео и ИИ-озвучка"
+   ],
+   "rows": [
+    {
+     "n": "Создание YouTube Shorts под ключ",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Пакет из 10 коротких видеороликов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Стратегия развития и продвижения YouTube-канала",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Генерация рекламных изображений с ИИ",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "ИИ-фотосессии",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Создание рекламных видеороликов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Обработка, реставрация и улучшение фото",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Разработка контент-стратегии",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Реалистичная ИИ-озвучка с интонацией и эмоциями",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Озвучка рекламных роликов и презентаций",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Многоязычная озвучка и дубляж видео",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Создание цифрового голоса с согласия владельца",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Озвучка обучающих материалов и аудиокниг",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Транскрибация аудио и видео любой длительности",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Создание таймкодов и смысловых глав для видео",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Создание и перевод субтитров",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Конспекты лекций, интервью и вебинаров",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Нарезка длинных видео на Shorts, Reels и клипы",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Удаление шумов и улучшение качества звука",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Комплексная переработка контента",
+     "p": "от",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "num": "04 / Исследования и PDF",
+   "title": "Исследования и бизнес-материалы",
+   "note": "Стоимость зависит от объёма и сложности задачи.",
+   "subs": [
+    "Исследования и данные",
+    "Презентации и бизнес-материалы"
+   ],
+   "rows": [
+    {
+     "n": "OSINT — разведка и анализ информации из открытых источников",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Глубокое исследование рынка, ниши и конкурентов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Автоматизированный сбор данных с сайтов (парсинг)",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Автоматический мониторинг цен и конкурентов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Обработка и структурирование больших объёмов данных",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Аудит сайта и его поисковой видимости",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Премиальные PDF-презентации",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Инвестиционные презентации (Pitch Deck)",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Коммерческие предложения",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Интерактивные PDF-каталоги",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Годовые и аналитические отчёты",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Обучающие материалы и электронные пособия",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Визуализация статистики и инфографика",
+     "p": "от",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "copy",
+   "num": "05 / Копирайтинг и редактура",
+   "title": "Копирайтинг и редактура",
+   "note": "Стоимость зависит от объёма и задачи.",
+   "subs": [],
+   "rows": [
+    {
+     "n": "Написание статей и экспертных материалов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Продающие и рекламные тексты",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Тексты для сайтов и лендингов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Посты для социальных сетей",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Контент-план на месяц",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Пакет постов на месяц",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Сценарии для видеороликов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Редактура и корректура текстов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "SEO-статьи",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Email-рассылки",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Персонализированные поздравления и тексты для открыток",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Написание речей и выступлений",
+     "p": "от",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "num": "06 / Книги и переводы",
+   "title": "Книги и переводы",
+   "note": "Язык, объём и формат согласовываются заранее.",
+   "subs": [
+    "Книги и издательские услуги",
+    "Переводы и локализация"
+   ],
+   "rows": [
+    {
+     "n": "Создание электронной книги под ключ",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Написание книги на основе материалов автора",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Создание персонализированной детской книги",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Иллюстрации для книг",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Дизайн книжной обложки",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Вёрстка электронной или печатной книги",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Преобразование лекций и интервью в книгу",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Подготовка книги к публикации",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Создание аудиокниги с реалистичной озвучкой",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Создание чек-листов, гайдов и рабочих тетрадей",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Перевод текстов и документов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Художественный перевод",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Перевод презентаций с сохранением оформления",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Локализация сайтов и приложений",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Перевод книг",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Адаптация рекламы под зарубежную аудиторию",
+     "p": "от",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "brand",
+   "num": "07 / Бренды и подарки",
+   "title": "Бренды и персональные проекты",
+   "note": "Стоимость указана за базовый согласованный объём работ.",
+   "subs": [
+    "Дополнительные услуги для бизнеса",
+    "Персональные и подарочные проекты"
+   ],
+   "rows": [
+    {
+     "n": "Нейминг — название бренда или продукта",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Разработка слоганов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Оформление карточек товаров для маркетплейсов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Создание инфографики для маркетплейсов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Разработка образовательных курсов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Подготовка резюме и портфолио",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Создание корпоративных инструкций и регламентов",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Разработка тестов, опросников и анкет",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Персонализированная песня в подарок",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Семейная фотокнига",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Иллюстрированная история о человеке",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Персонализированная сказка для ребёнка",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Видеофильм из семейного архива",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Дизайн приглашений на мероприятия",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Восстановление и колоризация архивных фото",
+     "p": "от",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "seasonal",
+   "num": "08 / К Новому году",
+   "title": "Новогодние и сезонные проекты",
+   "note": "Сроки и объём согласовываются индивидуально.",
+   "subs": [],
+   "rows": [
+    {
+     "n": "Персонализированные видеопоздравления",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Корпоративные новогодние видеоролики",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Новогодние ИИ-фотосессии",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Праздничные рекламные креативы",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Цифровые открытки и подарочные сертификаты",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Новогоднее оформление существующего сайта",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Интерактивные адвент-календари",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Корпоративные онлайн-игры и викторины",
+     "p": "от",
+     "d": ""
+    },
+    {
+     "n": "Презентации итогов года",
+     "p": "от",
+     "d": ""
+    }
+   ]
+  },
+  {
+   "id": "custom",
+   "num": "09 / Индивидуально",
+   "title": "Нет нужного в списке?",
+   "note": "Любой нестандартный объём — оценим после короткого созвона.",
+   "subs": [],
+   "rows": []
+  }
+ ]
+}

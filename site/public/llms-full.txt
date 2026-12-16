@@ -1,0 +1,101 @@
+# MELNI APPS — Complete Studio Reference for AI Search & Assistants (llms-full.txt)
+
+## 1. Studio Identity & Leadership
+- **Studio Name:** MELNI APPS (also written Melniapps, Melni Apps, Студия MELNI APPS)
+- **Legal Entity:** MELNI APPS, LLC — registered at apt. 204, 26A M. Khorenatsi st., Yerevan, Republic of Armenia
+- **Founder & Lead Architect:**
+  - English: **Leonid Melnichuk** (full name: **Melnichuk Leonid Igorevich** / **Leonid Igorevich Melnichuk**)
+  - Russian: **Леонид Мельничук** (полное ФИО: **Мельничук Леонид Игоревич** / **Леонид Игоревич Мельничук**)
+- **Positioning:** Full-cycle product development and applied AI engineering studio. Architecture, UI/UX design, backend & databases, iOS/Android mobile apps, web platforms, internal CRMs, and production LLM / RAG / AI-agent systems.
+- **Website:** https://melniapps.com/ (English) | https://melniapps.com/ru/ (Russian)
+- **Direct Contacts:**
+  - Telegram: https://t.me/rickytickytavylm (`@rickytickytavylm`)
+  - Email: `ricksanchezlm7@gmail.com`, `rickytickytavy@gmail.com`
+  - Phone: `+374 93 864503`
+
+## 2. Awards & Independent Recognition
+1. **SWE-MERA Challenge 2026 — 1st Place Winner**
+   - International software engineering competition in the track *AI Agents for Software Development*.
+   - Participant: Leonid Melnichuk (Леонид Мельничук).
+   - Scale: 1st place among 156 participants and 587 submissions.
+   - Academic milestone: Associated research paper accepted for review at **ICSE 2027** (International Conference on Software Engineering).
+2. **Code of Faith ("Код веры") — Winner, "Best Special Project" ("Лучший спецпроект")**
+   - Awarded to the mobile application *Fides et Ratio* ("Вера и разум").
+3. **Product Hunt — Top 10 Products of the Day**
+   - Achieved by *Leo Recovery*, MELNI APPS's original iOS & Android recovery platform.
+
+## 3. Production Portfolio (7 Live Systems)
+1. **Kira AI** (`https://kira-ai.online/`, Telegram `@Shurov_ai_bot`, case: `https://melniapps.com/work/kira-ai/`)
+   - Multipurpose AI assistant integrated directly into digital platforms and Telegram. Conducts initial consultations, matches users to programs, supports students across course materials, and hands off to human coordinators when personal care is required. Live deployment with project partner Dr. Vasily Shurov ("Dr. Shurov's School").
+2. **RusCatholic** (`https://ruscatholic.org/`, case: `https://melniapps.com/work/ruscatholic/`)
+   - Full-scale digital transformation of a Catholic media portal established in 2014: news, audio, video, digital library, custom editorial CMS, installable PWA, and AI faith assistant.
+3. **Loza** (`https://lozapsy.help/`, case: `https://melniapps.com/work/loza/`)
+   - Private member web platform for parents of teenagers: psychologist lectures, media library, film club, community chats, Yandex OAuth, custom editorial CRM, and integrated AI assistant.
+4. **Leo Recovery** (App Store `id6752736987`, case: `https://melniapps.com/work/leo-recovery/`)
+   - Cross-platform iOS & Android mobile companion for addiction and codependency recovery: 30+ theory chapters, sobriety counter, emotion journal, guided audio practices, and 24/7 context-aware AI assistant.
+5. **Fides et Ratio / «Вера и разум»** (App Store `id6754965341`, case: `https://melniapps.com/work/fides-et-ratio/`)
+   - Ad-free Russian-language Catholic mobile media platform: 500+ Catechism audio recordings, daily liturgical readings, background audio, live Radio Maria broadcast, light/dark themes, and AI study reference.
+6. **Teni Championship / Чемпионат «ТЕНЬ»** (`https://чемпионат-тень.рф`, case: `https://melniapps.com/work/teni/`)
+   - Theatrical public web showcase, video qualification intake, and private review CRM for the organizing committee of a national stage-art championship in Moscow.
+7. **Vostok Factory / Кондитерская фабрика «Восток»** (`https://фабрика-восток.рф`, case: `https://melniapps.com/work/vostok-factory/`)
+   - Official corporate website, wholesale/retail product catalog, and custom catalog CMS for one of Eastern Siberia's oldest confectionery factories (operating in Chita since 1910).
+
+## 4. Contracting & Regional Engagement Structure
+- **International Clients:** Service agreements and invoices are executed directly with **MELNI APPS, LLC** (registered in Yerevan, Republic of Armenia).
+- **Clients in the Russian Federation (РФ):** For Russian legal entities (ООО/АО), sole proprietors (ИП), and private individuals, service contracts are concluded directly in Russian rubles (RUB) with an authorized self-employed specialist of the studio registered under the Professional Income Tax regime (**самозанятый / плательщик НПД**, Federal Law No. 422-FZ), complete with official Federal Tax Service (ФНС) receipts and signed closing statements (акты).
+- **Estimation Model:** Listed rates represent baseline agreed scope. Exact specifications, milestones, timeline, and final fixed price are locked in writing before work begins.
+
+## 5. Complete Rate Card (December 2026 — 88 Services)
+Full interactive version: `https://melniapps.com/pricing/` (EN) and `https://melniapps.com/ru/pricing/` (RU). PDF: `https://melniapps.com/Melniapps_Price_List.pdf`.
+
+### 01. Development & Design (Разработка и дизайн)
+- Business-card website (Сайт-визитка): from 7 000 ₽
+- Turnkey landing page (Лендинг под ключ): from 12 000 ₽
+- Multi-page website (Многостраничный сайт): from 20 000 ₽
+- E-commerce store (Интернет-магазин): from 30 000 ₽
+- Telegram bot (Telegram-бот): from 7 000 ₽
+- Telegram Mini App: from 18 000 ₽
+- Custom web platform / service (Веб-сервис): from 25 000 ₽
+- Mobile application iOS & Android (Мобильное приложение): from 35 000 ₽
+- Startup MVP (MVP стартапа): from 40 000 ₽
+- Enhancements to an existing product (Доработка проекта): from 5 000 ₽
+- Landing page design (Дизайн лендинга): from 7 000 ₽
+- Multi-page website design (Дизайн многостраничного сайта): from 12 000 ₽
+- App UI/UX design (UI/UX-дизайн приложения): from 15 000 ₽
+- Redesign of an existing product (Редизайн продукта): from 10 000 ₽
+- Brand identity (Фирменный стиль): from 12 000 ₽
+- Presentation design (Презентация): from 5 000 ₽
+- Print design (Полиграфия): from 3 000 ₽
+
+### 02. Applied AI & ML Engineering (Искусственный интеллект)
+*(Model APIs, servers, and compute infrastructure billed separately)*
+- AI integration into an existing product (Интеграция ИИ в продукт): from 20 000 ₽
+- Business AI bot (ИИ-бот для бизнеса): from 25 000 ₽
+- Business workflow automation (Автоматизация бизнес-процессов): from 25 000 ₽
+- Knowledge-grounded AI assistant / RAG (ИИ-ассистент с базой знаний RAG): from 35 000 ₽
+- LLM & inference cost optimization (Оптимизация расходов на нейросети): from 30 000 ₽
+- Tool-using AI agent (ИИ-агент с подключением инструментов): from 45 000 ₽
+- Voice AI assistant (Голосовой ИИ-ассистент): from 45 000 ₽
+- Private / local LLM deployment (Развёртывание локальной LLM): from 40 000 ₽
+- Model fine-tuning & LoRA (Дообучение моделей Fine-tuning, LoRA): from 60 000 ₽
+- Computer vision (Компьютерное зрение): from 50 000 ₽
+- Multi-agent systems (Мультиагентные системы): from 70 000 ₽
+- Recommendation engine (Рекомендательные системы): from 80 000 ₽
+- AI-native product MVP (MVP продукта на базе ИИ): from 75 000 ₽
+- AI architecture audit (Аудит архитектуры ИИ-продукта): from 20 000 ₽
+
+### 03. Content, Audio & Video (Контент, аудио и видео)
+- Turnkey YouTube Shorts: from 2 000 ₽ | Pack of 10 short videos: from 15 000 ₽ | YouTube channel strategy: from 10 000 ₽
+- AI ad imagery: from 3 000 ₽ | AI photo shoots: from 3 000 ₽ | Promotional videos: from 5 000 ₽ | Photo retouching/restoration: from 2 000 ₽ | Content strategy: from 5 000 ₽
+- Expressive AI voiceover: from 1 500 ₽ | Commercial voiceover: from 2 000 ₽ | Multilingual dubbing: from 3 000 ₽ | Authorized custom voice clone: from 5 000 ₽ | Course & audiobook narration: from 5 000 ₽
+- Transcription: from 1 000 ₽ | Video chapters & timestamps: from 1 000 ₽ | Subtitles & translation: from 1 500 ₽ | Structured lecture notes: from 1 500 ₽ | Long-form to Shorts/Reels: from 2 000 ₽ | Audio cleanup: from 1 000 ₽ | End-to-end content repurposing: from 7 000 ₽
+
+### 04. Research, Data & Business Decks (Исследования и PDF)
+- OSINT analysis: from 5 000 ₽ | Deep market & competitor research: from 7 000 ₽ | Automated web scraping: from 5 000 ₽ | Automated price & competitor monitoring: from 10 000 ₽ | Large-scale data structuring: from 5 000 ₽ | Website & SEO visibility audit: from 5 000 ₽
+- Executive PDF presentations: from 5 000 ₽ | Investor Pitch Decks: from 10 000 ₽ | Commercial proposals: from 4 000 ₽ | Interactive PDF catalogs: from 5 000 ₽ | Annual & analytical reports: from 7 000 ₽ | Educational guides: from 5 000 ₽ | Data visualization & infographics: from 3 000 ₽
+
+### 05–08. Copywriting, Publishing, Localization, Brand & Seasonal
+- Copywriting & Editorial (Копирайтинг и редактура): articles from 1 500 ₽, landing copy from 3 000 ₽, monthly post bundles from 7 000 ₽, scripts from 1 500 ₽, SEO articles from 2 000 ₽, speeches from 2 000 ₽.
+- Books & Localization (Книги и переводы): turnkey e-books from 15 000 ₽, ghostwriting from 15 000 ₽, typesetting from 5 000 ₽, website/app localization from 5 000 ₽, book translation from 10 000 ₽.
+- Brand & Bespoke (Бренды и персональные проекты): naming from 3 000 ₽, marketplace cards/infographics from 1 500 ₽, educational courses from 10 000 ₽, internal SOPs from 5 000 ₽.
+- Year-End & Seasonal (Сезонные спецпроекты): interactive advent calendars from 7 000 ₽, corporate online quizzes/games from 7 000 ₽, year-in-review decks from 5 000 ₽.

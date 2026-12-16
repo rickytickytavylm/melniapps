@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/1wvptmvfjp5z8.css","style"]
+:HL["/_next/static/media/97a78206ed85b31a.p.1e_pik6192kxu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/e1a8515cf5fc1402.p.27fm4ooyvwe1g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"teni","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"work","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
+0:{"b":"j8omNgLEN-40Videiy1Ou","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

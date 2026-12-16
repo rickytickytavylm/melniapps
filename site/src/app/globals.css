@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-google-sans), "Inter", "Segoe UI", sans-serif;
+  /* scale 1.2 */
+  --text-48: 48px;
+  --text-48--line-height: 56px;
+  --text-40: 40px;
+  --text-40--line-height: 48px;
+  --text-32: 32px;
+  --text-32--line-height: 40px;
+  --text-28: 28px;
+  --text-28--line-height: 32px;
+  --text-24: 24px;
+  --text-24--line-height: 36px;
+  --text-18: 18px;
+  --text-18--line-height: 28px;
+  --text-16: 16px;
+  --text-16--line-height: 24px;
+  --text-13: 13px;
+  --text-13--line-height: 20px;
+  --text-11: 11px;
+  --text-11--line-height: 16px;
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --radius: 0.75rem;
+}
+
+:root {
+  --background: #fdfdfd;
+  --foreground: #27292d;
+  --card: #ffffff;
+  --muted: #f1f2f4;
+  --muted-foreground: #737577;
+  --border: #e8e9ec;
+  --lime: #e1f300;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-x: none;
+}
+
+.lime-control {
+  background-color: var(--lime);
+  color: #000;
+}
+
+.lime-control:hover {
+  background-color: #deef08;
+}
+
+.lime-control:active {
+  background-color: #cedf01;
+}
+
+.ghost-control {
+  background-color: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--border);
+}
+
+.ghost-control:hover {
+  background-color: var(--muted);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--muted);
+  color: var(--muted-foreground);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.page-wrap {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1200px;
+  padding-inline: 16px;
+}
+
+@media (min-width: 1440px) {
+  .page-wrap {
+    padding-inline: 0;
+  }
+}
+
+.section-num {
+  color: var(--muted-foreground);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

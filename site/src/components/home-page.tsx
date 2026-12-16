@@ -58,12 +58,12 @@ export function HomePage({ lang }: { lang: Lang }) {
               {tie(t.heroLead)}
             </p>
           </div>
-          <div className="flex w-full max-w-[460px] gap-3 max-md:max-w-none">
+          <div className="flex w-full max-w-[460px] gap-3 max-md:w-auto max-md:max-w-none">
             <a
               href={TG}
               target="_blank"
               rel="noopener"
-              className="lime-control hero-btn-primary flex h-[54px] flex-1 items-center justify-center rounded-[12px] px-6 text-16 font-medium max-md:h-[48px] max-md:rounded-full max-md:text-[15px] max-md:shadow-[0_8px_24px_rgba(10,30,10,0.25)]"
+              className="lime-control hero-btn-primary flex h-[54px] flex-1 items-center justify-center rounded-[12px] px-6 text-16 font-medium max-md:h-[48px] max-md:flex-none max-md:rounded-full max-md:px-8 max-md:text-[15px] max-md:shadow-[0_8px_24px_rgba(10,30,10,0.25)]"
             >
               {t.heroPrimary}
             </a>

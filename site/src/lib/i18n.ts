@@ -20,7 +20,7 @@ export const ui = {
     heroKicker: "Product development studio",
     heroTitle: "Apps built to change lives",
     heroLead:
-      "MELNI APPS is a full-cycle product development and applied AI studio. We design, build and run web platforms, iOS and Android apps, internal CRM systems and AI features.",
+      "A full-cycle product development and applied AI studio. We design and ship platforms, apps and CRM.",
     heroPrimary: "Discuss a project",
     heroSecondary: "See the work",
     stats: [
@@ -156,7 +156,7 @@ export const ui = {
     heroKicker: "Студия продуктовой разработки",
     heroTitle: "Приложения, которые меняют жизни",
     heroLead:
-      "Студия продуктовой разработки и прикладного искусственного интеллекта. Проектируем, дизайним и выводим в эксплуатацию веб-платформы, мобильные приложения для iOS и Android, внутренние CRM и ИИ-функции.",
+      "Студия продуктовой разработки и прикладного ИИ. Проектируем и запускаем платформы, приложения и CRM.",
     heroPrimary: "Обсудить проект",
     heroSecondary: "Смотреть работы",
     stats: [

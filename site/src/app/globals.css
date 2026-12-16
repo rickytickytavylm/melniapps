@@ -104,24 +104,12 @@ body {
   }
 
   .hero-btn-primary {
-    background: #101418;
-    color: #fff;
+    background: #fff;
+    color: #101418;
   }
 
   .hero-btn-primary:active {
-    background: #000;
-  }
-
-  .hero-btn-ghost {
-    background: rgba(255, 255, 255, 0.55);
-    color: #101418;
-    border-color: rgba(255, 255, 255, 0.65);
-    -webkit-backdrop-filter: blur(10px);
-    backdrop-filter: blur(10px);
-  }
-
-  .hero-btn-ghost:active {
-    background: rgba(255, 255, 255, 0.75);
+    background: rgba(255, 255, 255, 0.88);
   }
 }
 

@@ -37,7 +37,7 @@ export function HomePage({ lang }: { lang: Lang }) {
           className="pointer-events-none absolute inset-0 md:hidden"
           style={{
             backgroundImage:
-              "linear-gradient(180deg, rgba(255,255,255,.55) 0%, rgba(255,255,255,0) 40%, rgba(255,255,255,0) 82%, rgba(253,253,253,.9) 100%)",
+              "linear-gradient(180deg, rgba(255,255,255,.55) 0%, rgba(255,255,255,0) 40%, rgba(255,255,255,0) 86%, rgba(253,253,253,.75) 100%)",
           }}
         />
         {/* desktop backdrop */}
@@ -49,30 +49,30 @@ export function HomePage({ lang }: { lang: Lang }) {
               "linear-gradient(180deg, #dbe4f5 0%, #e2e9f6 25%, #ecf0f9 55%, #f8f9fc 85%, #fdfdfd 100%)",
           }}
         />
-        <div className="page-wrap relative flex min-h-[560px] flex-col items-center justify-center gap-7 py-20 text-center max-md:min-h-[100svh] max-md:justify-start max-md:gap-0 max-md:px-5 max-md:pt-[72px] max-md:pb-12 md:min-h-[640px]">
-          <div className="flex flex-col items-center gap-7 max-md:gap-5">
-            <h1 className="max-w-[820px] text-48 font-medium max-md:text-[30px] max-md:leading-[36px] max-md:text-[#101418]">
+        <div className="page-wrap relative flex min-h-[560px] flex-col items-center justify-center gap-7 py-20 text-center max-md:h-[640px] max-md:min-h-0 max-md:justify-between max-md:px-5 max-md:pt-[68px] max-md:pb-10 md:min-h-[640px]">
+          <div className="flex flex-col items-center gap-7 max-md:gap-4">
+            <h1 className="max-w-[820px] text-48 font-medium max-md:text-[27px] max-md:leading-[33px] max-md:text-[#101418]">
               {t.heroTitle}
             </h1>
-            <p className="max-w-[640px] text-18 leading-[28px] text-[#4b4d52] max-md:text-15 max-md:leading-[23px] max-md:text-[#101418]/80">
+            <p className="max-w-[640px] text-18 leading-[28px] text-[#4b4d52] max-md:max-w-[330px] max-md:text-[14px] max-md:leading-[21px] max-md:text-[#101418]/80">
               {tie(t.heroLead)}
             </p>
-            <div className="flex w-full max-w-[460px] gap-3 max-md:max-w-none">
-              <a
-                href={TG}
-                target="_blank"
-                rel="noopener"
-                className="lime-control hero-btn-primary flex h-[54px] flex-1 items-center justify-center rounded-[12px] px-6 text-16 font-medium max-md:h-[46px] max-md:rounded-full max-md:px-3 max-md:text-[14px] max-md:whitespace-nowrap"
-              >
-                {t.heroPrimary}
-              </a>
-              <a
-                href="#work"
-                className="ghost-control hero-btn-ghost flex h-[54px] flex-1 items-center justify-center rounded-[12px] bg-white/70 px-6 text-16 font-medium max-md:h-[46px] max-md:rounded-full max-md:px-3 max-md:text-[14px] max-md:whitespace-nowrap"
-              >
-                {t.heroSecondary}
-              </a>
-            </div>
+          </div>
+          <div className="flex w-full max-w-[460px] gap-3 max-md:max-w-none">
+            <a
+              href={TG}
+              target="_blank"
+              rel="noopener"
+              className="lime-control hero-btn-primary flex h-[54px] flex-1 items-center justify-center rounded-[12px] px-6 text-16 font-medium max-md:h-[48px] max-md:rounded-full max-md:text-[15px] max-md:shadow-[0_8px_24px_rgba(10,30,10,0.25)]"
+            >
+              {t.heroPrimary}
+            </a>
+            <a
+              href="#work"
+              className="ghost-control flex h-[54px] flex-1 items-center justify-center rounded-[12px] bg-white/70 px-6 text-16 font-medium max-md:hidden"
+            >
+              {t.heroSecondary}
+            </a>
           </div>
         </div>
       </section>

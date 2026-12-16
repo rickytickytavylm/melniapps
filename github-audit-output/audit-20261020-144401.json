@@ -1,0 +1,3045 @@
+{
+  "account": "rickytickytavylm",
+  "generated_at": "2026-10-20T11:44:01.288594+00:00",
+  "window_days": 14,
+  "caveat": "Клонирования за 14 дней не доказывают кражу кода. GitHub не раскрывает личности клонировавших. Число форков — текущий показатель репозитория, а не активность за 14 дней. Суммировать ежедневные uniques нельзя: один человек попадет в несколько дней. В таблице уникальные клоны взяты из поля uniques за весь период.",
+  "identity_check": {
+    "cloner_ip_available": false,
+    "cloner_user_available": false,
+    "clone_source_available": false,
+    "note": "GitHub не сообщает владельцу репозитория, кто клонировал код, с какого IP и из какого источника. Traffic API отдает только суммы: count, uniques и разбивку по дням. Эндпоинт traffic/popular/referrers относится к просмотрам страницы репозитория и содержит сайт-источник перехода, а не личность клонировавшего и не IP. Скачивание ZIP и копирование отдельных файлов в эту статистику клонов не входят. Журнал аудита git.clone доступен организациям, а не как список анонимных клонов личного аккаунта.",
+    "referrers_sample": null,
+    "referrers_sample_keys": []
+  },
+  "repositories": [
+    {
+      "repository": "loza_classic",
+      "full_name": "rickytickytavylm/loza_classic",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/loza_classic",
+      "clones": 388,
+      "uniques": 138,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 55,
+          "uniques": 26
+        },
+        {
+          "date": "2026-10-07",
+          "count": 22,
+          "uniques": 11
+        },
+        {
+          "date": "2026-10-08",
+          "count": 4,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-09",
+          "count": 11,
+          "uniques": 3
+        },
+        {
+          "date": "2026-10-10",
+          "count": 19,
+          "uniques": 8
+        },
+        {
+          "date": "2026-10-11",
+          "count": 18,
+          "uniques": 8
+        },
+        {
+          "date": "2026-10-12",
+          "count": 13,
+          "uniques": 4
+        },
+        {
+          "date": "2026-10-13",
+          "count": 54,
+          "uniques": 28
+        },
+        {
+          "date": "2026-10-14",
+          "count": 19,
+          "uniques": 9
+        },
+        {
+          "date": "2026-10-15",
+          "count": 28,
+          "uniques": 8
+        },
+        {
+          "date": "2026-10-16",
+          "count": 53,
+          "uniques": 22
+        },
+        {
+          "date": "2026-10-17",
+          "count": 59,
+          "uniques": 23
+        },
+        {
+          "date": "2026-10-18",
+          "count": 27,
+          "uniques": 13
+        },
+        {
+          "date": "2026-10-19",
+          "count": 6,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "vostok_admin",
+      "full_name": "rickytickytavylm/vostok_admin",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/vostok_admin",
+      "clones": 111,
+      "uniques": 61,
+      "views": 2,
+      "view_uniques": 1,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-07",
+          "count": 53,
+          "uniques": 26
+        },
+        {
+          "date": "2026-10-08",
+          "count": 47,
+          "uniques": 25
+        },
+        {
+          "date": "2026-10-09",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-15",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-17",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [
+        {
+          "date": "2026-10-07",
+          "count": 2,
+          "uniques": 1
+        }
+      ],
+      "error": null
+    },
+    {
+      "repository": "shurov_education_frontend",
+      "full_name": "rickytickytavylm/shurov_education_frontend",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/shurov_education_frontend",
+      "clones": 106,
+      "uniques": 56,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 4,
+          "uniques": 3
+        },
+        {
+          "date": "2026-10-07",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-08",
+          "count": 35,
+          "uniques": 18
+        },
+        {
+          "date": "2026-10-09",
+          "count": 8,
+          "uniques": 5
+        },
+        {
+          "date": "2026-10-10",
+          "count": 4,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 36,
+          "uniques": 18
+        },
+        {
+          "date": "2026-10-14",
+          "count": 10,
+          "uniques": 5
+        },
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "kira_sale_frontend",
+      "full_name": "rickytickytavylm/kira_sale_frontend",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/kira_sale_frontend",
+      "clones": 108,
+      "uniques": 55,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 44,
+          "uniques": 23
+        },
+        {
+          "date": "2026-10-07",
+          "count": 18,
+          "uniques": 9
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 3,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 24,
+          "uniques": 12
+        },
+        {
+          "date": "2026-10-16",
+          "count": 14,
+          "uniques": 9
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "melniapps",
+      "full_name": "rickytickytavylm/melniapps",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/melniapps",
+      "clones": 79,
+      "uniques": 36,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 11,
+          "uniques": 4
+        },
+        {
+          "date": "2026-10-07",
+          "count": 18,
+          "uniques": 10
+        },
+        {
+          "date": "2026-10-11",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-12",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 18,
+          "uniques": 7
+        },
+        {
+          "date": "2026-10-17",
+          "count": 27,
+          "uniques": 13
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "masha_landing_first",
+      "full_name": "rickytickytavylm/masha_landing_first",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/masha_landing_first",
+      "clones": 61,
+      "uniques": 36,
+      "views": 2,
+      "view_uniques": 1,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-08",
+          "count": 27,
+          "uniques": 9
+        },
+        {
+          "date": "2026-10-09",
+          "count": 15,
+          "uniques": 11
+        },
+        {
+          "date": "2026-10-10",
+          "count": 7,
+          "uniques": 7
+        },
+        {
+          "date": "2026-10-12",
+          "count": 6,
+          "uniques": 4
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [
+        {
+          "date": "2026-10-08",
+          "count": 2,
+          "uniques": 1
+        }
+      ],
+      "error": null
+    },
+    {
+      "repository": "loza_admin_panel",
+      "full_name": "rickytickytavylm/loza_admin_panel",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/loza_admin_panel",
+      "clones": 41,
+      "uniques": 22,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 4,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-07",
+          "count": 5,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-09",
+          "count": 16,
+          "uniques": 9
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 12,
+          "uniques": 7
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "vinovna_li_front",
+      "full_name": "rickytickytavylm/vinovna_li_front",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/vinovna_li_front",
+      "clones": 31,
+      "uniques": 22,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 17,
+          "uniques": 12
+        },
+        {
+          "date": "2026-10-07",
+          "count": 10,
+          "uniques": 7
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "loza-admin",
+      "full_name": "rickytickytavylm/loza-admin",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/loza-admin",
+      "clones": 35,
+      "uniques": 19,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 4,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-09",
+          "count": 4,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 22,
+          "uniques": 12
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "shadow_frontend",
+      "full_name": "rickytickytavylm/shadow_frontend",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/shadow_frontend",
+      "clones": 26,
+      "uniques": 19,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 4,
+          "uniques": 3
+        },
+        {
+          "date": "2026-10-07",
+          "count": 15,
+          "uniques": 9
+        },
+        {
+          "date": "2026-10-08",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-09",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "Vostok_Prime",
+      "full_name": "rickytickytavylm/Vostok_Prime",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/Vostok_Prime",
+      "clones": 24,
+      "uniques": 18,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-07",
+          "count": 16,
+          "uniques": 10
+        },
+        {
+          "date": "2026-10-09",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 3,
+          "uniques": 3
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "fides_web",
+      "full_name": "rickytickytavylm/fides_web",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/fides_web",
+      "clones": 19,
+      "uniques": 15,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 3,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-11",
+          "count": 3,
+          "uniques": 3
+        },
+        {
+          "date": "2026-10-13",
+          "count": 10,
+          "uniques": 7
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "leo-site",
+      "full_name": "rickytickytavylm/leo-site",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/leo-site",
+      "clones": 19,
+      "uniques": 15,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 6,
+          "uniques": 5
+        },
+        {
+          "date": "2026-10-07",
+          "count": 7,
+          "uniques": 4
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-12",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "legendary-broccoli",
+      "full_name": "rickytickytavylm/legendary-broccoli",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/legendary-broccoli",
+      "clones": 16,
+      "uniques": 15,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-07",
+          "count": 3,
+          "uniques": 3
+        },
+        {
+          "date": "2026-10-08",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-09",
+          "count": 3,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-15",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-18",
+          "count": 3,
+          "uniques": 3
+        },
+        {
+          "date": "2026-10-19",
+          "count": 3,
+          "uniques": 3
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "coda_landing_second",
+      "full_name": "rickytickytavylm/coda_landing_second",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/coda_landing_second",
+      "clones": 18,
+      "uniques": 13,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 5,
+          "uniques": 3
+        },
+        {
+          "date": "2026-10-07",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-08",
+          "count": 4,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "products_and_scripts",
+      "full_name": "rickytickytavylm/products_and_scripts",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/products_and_scripts",
+      "clones": 22,
+      "uniques": 11,
+      "views": 2,
+      "view_uniques": 1,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-17",
+          "count": 18,
+          "uniques": 7
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [
+        {
+          "date": "2026-10-17",
+          "count": 2,
+          "uniques": 1
+        }
+      ],
+      "error": null
+    },
+    {
+      "repository": "coda_landing",
+      "full_name": "rickytickytavylm/coda_landing",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/coda_landing",
+      "clones": 17,
+      "uniques": 11,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 7,
+          "uniques": 4
+        },
+        {
+          "date": "2026-10-07",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-08",
+          "count": 4,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-10",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "kira_for_managers",
+      "full_name": "rickytickytavylm/kira_for_managers",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/kira_for_managers",
+      "clones": 18,
+      "uniques": 10,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 15,
+          "uniques": 7
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "shadow_admin",
+      "full_name": "rickytickytavylm/shadow_admin",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/shadow_admin",
+      "clones": 13,
+      "uniques": 10,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 5,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-09",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-17",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-19",
+          "count": 3,
+          "uniques": 3
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "Im_catholic_admin",
+      "full_name": "rickytickytavylm/Im_catholic_admin",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/Im_catholic_admin",
+      "clones": 11,
+      "uniques": 8,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 7,
+          "uniques": 5
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "fides-at-ratio",
+      "full_name": "rickytickytavylm/fides-at-ratio",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/fides-at-ratio",
+      "clones": 7,
+      "uniques": 7,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-10",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-12",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "suchi",
+      "full_name": "rickytickytavylm/suchi",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/suchi",
+      "clones": 7,
+      "uniques": 7,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 3,
+          "uniques": 3
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "tg-sistema",
+      "full_name": "rickytickytavylm/tg-sistema",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/tg-sistema",
+      "clones": 7,
+      "uniques": 7,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-08",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-19",
+          "count": 3,
+          "uniques": 3
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "probable-happiness",
+      "full_name": "rickytickytavylm/probable-happiness",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/probable-happiness",
+      "clones": 6,
+      "uniques": 6,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-11",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "Rehab",
+      "full_name": "rickytickytavylm/Rehab",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/Rehab",
+      "clones": 6,
+      "uniques": 6,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-08",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "ruslan",
+      "full_name": "rickytickytavylm/ruslan",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/ruslan",
+      "clones": 6,
+      "uniques": 6,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "dashboard",
+      "full_name": "rickytickytavylm/dashboard",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/dashboard",
+      "clones": 5,
+      "uniques": 5,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "diaryapp",
+      "full_name": "rickytickytavylm/diaryapp",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/diaryapp",
+      "clones": 5,
+      "uniques": 5,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-12",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "emoji-app",
+      "full_name": "rickytickytavylm/emoji-app",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/emoji-app",
+      "clones": 5,
+      "uniques": 5,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-07",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-09",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "GAMEs",
+      "full_name": "rickytickytavylm/GAMEs",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/GAMEs",
+      "clones": 5,
+      "uniques": 5,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-12",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "kira_front",
+      "full_name": "rickytickytavylm/kira_front",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/kira_front",
+      "clones": 5,
+      "uniques": 5,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-12",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "leo_",
+      "full_name": "rickytickytavylm/leo_",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/leo_",
+      "clones": 5,
+      "uniques": 5,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-14",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "portfolio",
+      "full_name": "rickytickytavylm/portfolio",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/portfolio",
+      "clones": 5,
+      "uniques": 5,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-09",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "rick-and-Morty---app",
+      "full_name": "rickytickytavylm/rick-and-Morty---app",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/rick-and-Morty---app",
+      "clones": 5,
+      "uniques": 5,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-08",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "suchi_hub",
+      "full_name": "rickytickytavylm/suchi_hub",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/suchi_hub",
+      "clones": 5,
+      "uniques": 5,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-12",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "tests",
+      "full_name": "rickytickytavylm/tests",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/tests",
+      "clones": 5,
+      "uniques": 5,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "admin-panel-fides",
+      "full_name": "rickytickytavylm/admin-panel-fides",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/admin-panel-fides",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-07",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "arbuz-app",
+      "full_name": "rickytickytavylm/arbuz-app",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/arbuz-app",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-09",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "bb-hotel-breakfast-promo",
+      "full_name": "rickytickytavylm/bb-hotel-breakfast-promo",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/bb-hotel-breakfast-promo",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-12",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "emotionSafe",
+      "full_name": "rickytickytavylm/emotionSafe",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/emotionSafe",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "ImFreee",
+      "full_name": "rickytickytavylm/ImFreee",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/ImFreee",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "Imsafe",
+      "full_name": "rickytickytavylm/Imsafe",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/Imsafe",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "LeoNews",
+      "full_name": "rickytickytavylm/LeoNews",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/LeoNews",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "nord-Cafe-promo",
+      "full_name": "rickytickytavylm/nord-Cafe-promo",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/nord-Cafe-promo",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "novik",
+      "full_name": "rickytickytavylm/novik",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/novik",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-09",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "shurov_open_week",
+      "full_name": "rickytickytavylm/shurov_open_week",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/shurov_open_week",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "vip",
+      "full_name": "rickytickytavylm/vip",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/vip",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "vostok-8",
+      "full_name": "rickytickytavylm/vostok-8",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/vostok-8",
+      "clones": 4,
+      "uniques": 4,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-13",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-18",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "-",
+      "full_name": "rickytickytavylm/-",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/-",
+      "clones": 3,
+      "uniques": 3,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-14",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "AddictionStructure",
+      "full_name": "rickytickytavylm/AddictionStructure",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/AddictionStructure",
+      "clones": 3,
+      "uniques": 3,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "central_platform",
+      "full_name": "rickytickytavylm/central_platform",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/central_platform",
+      "clones": 3,
+      "uniques": 3,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "elbrus-landing",
+      "full_name": "rickytickytavylm/elbrus-landing",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/elbrus-landing",
+      "clones": 3,
+      "uniques": 3,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-16",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "form",
+      "full_name": "rickytickytavylm/form",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/form",
+      "clones": 3,
+      "uniques": 3,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-09",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "marie-site",
+      "full_name": "rickytickytavylm/marie-site",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/marie-site",
+      "clones": 3,
+      "uniques": 3,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-11",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "national_recovery_front",
+      "full_name": "rickytickytavylm/national_recovery_front",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/national_recovery_front",
+      "clones": 3,
+      "uniques": 3,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "sistema-landing",
+      "full_name": "rickytickytavylm/sistema-landing",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/sistema-landing",
+      "clones": 3,
+      "uniques": 3,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "StarRehab-app",
+      "full_name": "rickytickytavylm/StarRehab-app",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/StarRehab-app",
+      "clones": 3,
+      "uniques": 3,
+      "views": 1,
+      "view_uniques": 1,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-10",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [
+        {
+          "date": "2026-10-06",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "error": null
+    },
+    {
+      "repository": "way_career_front",
+      "full_name": "rickytickytavylm/way_career_front",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/way_career_front",
+      "clones": 3,
+      "uniques": 3,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 2
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "way_for_t",
+      "full_name": "rickytickytavylm/way_for_t",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/way_for_t",
+      "clones": 3,
+      "uniques": 3,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-07",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "obrazm-training",
+      "full_name": "rickytickytavylm/obrazm-training",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/obrazm-training",
+      "clones": 2,
+      "uniques": 2,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "summer_shurov",
+      "full_name": "rickytickytavylm/summer_shurov",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/summer_shurov",
+      "clones": 2,
+      "uniques": 2,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "kira_sale_backend",
+      "full_name": "rickytickytavylm/kira_sale_backend",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/kira_sale_backend",
+      "clones": 21,
+      "uniques": 1,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-08",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-17",
+          "count": 14,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "loza-backend",
+      "full_name": "rickytickytavylm/loza-backend",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/loza-backend",
+      "clones": 19,
+      "uniques": 1,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-08",
+          "count": 7,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-09",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-12",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-13",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 3,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-16",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-17",
+          "count": 1,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "shurov_ai",
+      "full_name": "rickytickytavylm/shurov_ai",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/shurov_ai",
+      "clones": 10,
+      "uniques": 1,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-06",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-15",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 6,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "fides-at-ratio_server",
+      "full_name": "rickytickytavylm/fides-at-ratio_server",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/fides-at-ratio_server",
+      "clones": 5,
+      "uniques": 1,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [
+        {
+          "date": "2026-10-13",
+          "count": 3,
+          "uniques": 1
+        },
+        {
+          "date": "2026-10-19",
+          "count": 2,
+          "uniques": 1
+        }
+      ],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "-_-_-",
+      "full_name": "rickytickytavylm/-_-_-",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/-_-_-",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "backend-ruslan",
+      "full_name": "rickytickytavylm/backend-ruslan",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/backend-ruslan",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "bot",
+      "full_name": "rickytickytavylm/bot",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/bot",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "edTech_back",
+      "full_name": "rickytickytavylm/edTech_back",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/edTech_back",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "Faith",
+      "full_name": "rickytickytavylm/Faith",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/Faith",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "kira_backend",
+      "full_name": "rickytickytavylm/kira_backend",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/kira_backend",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "konstrukt",
+      "full_name": "rickytickytavylm/konstrukt",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/konstrukt",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "leo-tg-frontend",
+      "full_name": "rickytickytavylm/leo-tg-frontend",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/leo-tg-frontend",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "leo-tg-server",
+      "full_name": "rickytickytavylm/leo-tg-server",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/leo-tg-server",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "Leo_RN",
+      "full_name": "rickytickytavylm/Leo_RN",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/Leo_RN",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "Leo_RN_Frontend",
+      "full_name": "rickytickytavylm/Leo_RN_Frontend",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/Leo_RN_Frontend",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "LeoRecovery",
+      "full_name": "rickytickytavylm/LeoRecovery",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/LeoRecovery",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "loza-front",
+      "full_name": "rickytickytavylm/loza-front",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/loza-front",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "Marie-1.0",
+      "full_name": "rickytickytavylm/Marie-1.0",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/Marie-1.0",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "Marie_web",
+      "full_name": "rickytickytavylm/Marie_web",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/Marie_web",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "nope_app",
+      "full_name": "rickytickytavylm/nope_app",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/nope_app",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "nope_server",
+      "full_name": "rickytickytavylm/nope_server",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/nope_server",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "prism_app",
+      "full_name": "rickytickytavylm/prism_app",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/prism_app",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "prism_back",
+      "full_name": "rickytickytavylm/prism_back",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/prism_back",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "promo_start",
+      "full_name": "rickytickytavylm/promo_start",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/promo_start",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "shadow_backend",
+      "full_name": "rickytickytavylm/shadow_backend",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/shadow_backend",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "sistema-frontend",
+      "full_name": "rickytickytavylm/sistema-frontend",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/sistema-frontend",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "sitema-landing",
+      "full_name": "rickytickytavylm/sitema-landing",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/sitema-landing",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "Vostok_backend",
+      "full_name": "rickytickytavylm/Vostok_backend",
+      "private": false,
+      "html_url": "https://github.com/rickytickytavylm/Vostok_backend",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "vostok_backend_prime",
+      "full_name": "rickytickytavylm/vostok_backend_prime",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/vostok_backend_prime",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    },
+    {
+      "repository": "way_career_backend",
+      "full_name": "rickytickytavylm/way_career_backend",
+      "private": true,
+      "html_url": "https://github.com/rickytickytavylm/way_career_backend",
+      "clones": 0,
+      "uniques": 0,
+      "views": 0,
+      "view_uniques": 0,
+      "forks": 0,
+      "fork_urls": [],
+      "clone_days": [],
+      "view_days": [],
+      "error": null
+    }
+  ]
+}
